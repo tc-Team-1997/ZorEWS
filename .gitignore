@@ -75,3 +75,6 @@ reports/newman/
 # Uploaded documents
 *.pdf.pdf
 MASTER SETUP-EWS*
+
+# Playwright MCP debug artifacts (browser console logs + page snapshots)
+.playwright-mcp/
