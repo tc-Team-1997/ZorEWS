@@ -1,0 +1,1 @@
+{"event_id":"evt_movd50ku_0001","event_type":"case.created","ts":"2026-05-07T10:48:26.670Z","case_id":"985233b0-86a0-50ac-8596-81c9d8b8c473","alert_id":"a-9001","customer_id":"c-115","prior_state":null,"new_state":"open","payload":{"severity":"critical"}}

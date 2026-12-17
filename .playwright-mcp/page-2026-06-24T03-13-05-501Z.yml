@@ -1,0 +1,1200 @@
+- generic [ref=e3]:
+  - link "Skip to main content" [ref=e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e11]:
+        - paragraph [ref=e12]: ZorEWS
+        - paragraph [ref=e13]: Early Warning System
+    - navigation "Primary" [ref=e14]:
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - link "Dashboard" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - img [ref=e18]
+            - generic [ref=e23]: Dashboard
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - button "Data Cleaning" [expanded] [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]:
+              - img [ref=e28]
+              - generic [ref=e32]: Data Cleaning
+            - img [ref=e33]
+          - list [ref=e35]:
+            - listitem [ref=e36]:
+              - link "Data ingestion" [ref=e37] [cursor=pointer]:
+                - /url: /admin/ingestion
+                - img [ref=e38]
+                - generic [ref=e42]: Data ingestion
+            - listitem [ref=e43]:
+              - link "Data profiling (AI)" [ref=e44] [cursor=pointer]:
+                - /url: /admin/data-profiling
+                - img [ref=e45]
+                - generic [ref=e57]: Data profiling (AI)
+            - listitem [ref=e58]:
+              - link "Anomaly detection (AI)" [ref=e59] [cursor=pointer]:
+                - /url: /admin/anomalies
+                - img [ref=e60]
+                - generic [ref=e62]: Anomaly detection (AI)
+            - listitem [ref=e63]:
+              - link "Reconciliation" [ref=e64] [cursor=pointer]:
+                - /url: /admin/reconciliation
+                - img [ref=e65]
+                - generic [ref=e69]: Reconciliation
+            - listitem [ref=e70]:
+              - link "DQ score" [ref=e71] [cursor=pointer]:
+                - /url: /admin/dq-score
+                - img [ref=e72]
+                - generic [ref=e75]: DQ score
+            - listitem [ref=e76]:
+              - link "Streaming Latency" [ref=e77] [cursor=pointer]:
+                - /url: /admin/streaming-latency
+                - img [ref=e78]
+                - generic [ref=e81]: Streaming Latency
+            - listitem [ref=e82]:
+              - link "Integration Readiness" [ref=e83] [cursor=pointer]:
+                - /url: /admin/integration-readiness
+                - img [ref=e84]
+                - generic [ref=e86]: Integration Readiness
+        - generic [ref=e87]:
+          - button "Bank — Early Warning" [expanded] [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]:
+              - img [ref=e90]
+              - generic [ref=e93]: Bank — Early Warning
+            - img [ref=e94]
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Borrower watch" [ref=e98] [cursor=pointer]:
+                - /url: /borrower-watch
+                - img [ref=e99]
+                - generic [ref=e102]: Borrower watch
+            - listitem [ref=e103]:
+              - link "Account behaviour" [ref=e104] [cursor=pointer]:
+                - /url: /account-behaviour
+                - img [ref=e105]
+                - generic [ref=e107]: Account behaviour
+            - listitem [ref=e108]:
+              - link "Financial ratios" [ref=e109] [cursor=pointer]:
+                - /url: /financial-ratios
+                - img [ref=e110]
+                - generic [ref=e112]: Financial ratios
+            - listitem [ref=e113]:
+              - link "SMA Classification" [ref=e114] [cursor=pointer]:
+                - /url: /banking/sma
+                - img [ref=e115]
+                - generic [ref=e118]: SMA Classification
+            - listitem [ref=e119]:
+              - link "NPA Prediction" [ref=e120] [cursor=pointer]:
+                - /url: /banking/npa-prediction
+                - img [ref=e121]
+                - generic [ref=e133]: NPA Prediction
+            - listitem [ref=e134]:
+              - link "Fraud signals" [ref=e135] [cursor=pointer]:
+                - /url: /fraud-signals
+                - img [ref=e136]
+                - generic [ref=e138]: Fraud signals
+            - listitem [ref=e139]:
+              - link "Sector Watch" [ref=e140] [cursor=pointer]:
+                - /url: /banking/sectors
+                - img [ref=e141]
+                - generic [ref=e143]: Sector Watch
+            - listitem [ref=e144]:
+              - link "Collections Risk" [ref=e145] [cursor=pointer]:
+                - /url: /collections-risk
+                - img [ref=e146]
+                - generic [ref=e152]: Collections Risk
+            - listitem [ref=e153]:
+              - link "Borrower Timeline" [ref=e154] [cursor=pointer]:
+                - /url: /borrower-timeline
+                - img [ref=e155]
+                - generic [ref=e159]: Borrower Timeline
+            - listitem [ref=e160]:
+              - link "Branch & Geography Risk" [ref=e161] [cursor=pointer]:
+                - /url: /branch-heatmap
+                - img [ref=e162]
+                - generic [ref=e164]: Branch & Geography Risk
+            - listitem [ref=e165]:
+              - link "Customers" [ref=e166] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e167]
+                - generic [ref=e172]: Customers
+        - generic [ref=e173]:
+          - button "Insurance — Early Warning" [expanded] [ref=e174] [cursor=pointer]:
+            - generic [ref=e175]:
+              - img [ref=e176]
+              - generic [ref=e179]: Insurance — Early Warning
+            - img [ref=e180]
+          - list [ref=e182]:
+            - listitem [ref=e183]:
+              - link "Policy Lapse Risk" [ref=e184] [cursor=pointer]:
+                - /url: /insurance/policy-lapse
+                - img [ref=e185]
+                - generic [ref=e188]: Policy Lapse Risk
+            - listitem [ref=e189]:
+              - link "Claims Anomaly" [ref=e190] [cursor=pointer]:
+                - /url: /insurance/claims-anomaly
+                - img [ref=e191]
+                - generic [ref=e193]: Claims Anomaly
+            - listitem [ref=e194]:
+              - link "Fraud Detection" [ref=e195] [cursor=pointer]:
+                - /url: /insurance/fraud
+                - img [ref=e196]
+                - generic [ref=e200]: Fraud Detection
+            - listitem [ref=e201]:
+              - link "Solvency Watch" [ref=e202] [cursor=pointer]:
+                - /url: /insurance/solvency
+                - img [ref=e203]
+                - generic [ref=e206]: Solvency Watch
+            - listitem [ref=e207]:
+              - link "Persistency Watch" [ref=e208] [cursor=pointer]:
+                - /url: /insurance/persistency
+                - img [ref=e209]
+                - generic [ref=e211]: Persistency Watch
+            - listitem [ref=e212]:
+              - link "Underwriting Deviation" [ref=e213] [cursor=pointer]:
+                - /url: /insurance/underwriting
+                - img [ref=e214]
+                - generic [ref=e215]: Underwriting Deviation
+            - listitem [ref=e216]:
+              - link "Channel Risk" [ref=e217] [cursor=pointer]:
+                - /url: /insurance/channel-risk
+                - img [ref=e218]
+                - generic [ref=e223]: Channel Risk
+            - listitem [ref=e224]:
+              - link "Claim Investigation" [ref=e225] [cursor=pointer]:
+                - /url: /insurance/claim-investigation
+                - img [ref=e226]
+                - generic [ref=e231]: Claim Investigation
+            - listitem [ref=e232]:
+              - link "Policy Timeline" [ref=e233] [cursor=pointer]:
+                - /url: /insurance/policy-timeline
+                - img [ref=e234]
+                - generic [ref=e238]: Policy Timeline
+            - listitem [ref=e239]:
+              - link "Insurance Heatmaps" [ref=e240] [cursor=pointer]:
+                - /url: /insurance/heatmaps
+                - img [ref=e241]
+                - generic [ref=e243]: Insurance Heatmaps
+        - generic [ref=e244]:
+          - button "Action Center" [expanded] [ref=e245] [cursor=pointer]:
+            - generic [ref=e246]:
+              - img [ref=e247]
+              - generic [ref=e250]: Action Center
+            - img [ref=e251]
+          - list [ref=e253]:
+            - listitem [ref=e254]:
+              - link "Role Dashboard" [ref=e255] [cursor=pointer]:
+                - /url: /dashboards/role-based
+                - img [ref=e256]
+                - generic [ref=e261]: Role Dashboard
+            - listitem [ref=e262]:
+              - link "Dashboard Builder" [ref=e263] [cursor=pointer]:
+                - /url: /dashboards/builder
+                - img [ref=e264]
+                - generic [ref=e269]: Dashboard Builder
+            - listitem [ref=e270]:
+              - link "Executive Cockpit" [ref=e271] [cursor=pointer]:
+                - /url: /executive-cockpit
+                - img [ref=e272]
+                - generic [ref=e274]: Executive Cockpit
+            - listitem [ref=e275]:
+              - link "Predictive Risk Center" [ref=e276] [cursor=pointer]:
+                - /url: /predictive-risk-center
+                - img [ref=e277]
+                - generic [ref=e284]: Predictive Risk Center
+            - listitem [ref=e285]:
+              - link "Investigation Center" [ref=e286] [cursor=pointer]:
+                - /url: /investigation-center
+                - img [ref=e287]
+                - generic [ref=e290]: Investigation Center
+            - listitem [ref=e291]:
+              - link "Regulatory Compliance Center" [ref=e292] [cursor=pointer]:
+                - /url: /regulatory-compliance-center
+                - img [ref=e293]
+                - generic [ref=e299]: Regulatory Compliance Center
+            - listitem [ref=e300]:
+              - link "Data Fabric Center" [ref=e301] [cursor=pointer]:
+                - /url: /data-fabric-center
+                - img [ref=e302]
+                - generic [ref=e308]: Data Fabric Center
+            - listitem [ref=e309]:
+              - link "Enterprise Demo Foundation" [ref=e310] [cursor=pointer]:
+                - /url: /enterprise-demo-center
+                - img [ref=e311]
+                - generic [ref=e313]: Enterprise Demo Foundation
+            - listitem [ref=e314]:
+              - link "Demo Readiness & UAT" [ref=e315] [cursor=pointer]:
+                - /url: /demo-readiness-center
+                - img [ref=e316]
+                - generic [ref=e320]: Demo Readiness & UAT
+            - listitem [ref=e321]:
+              - link "Digital Twin Simulation" [ref=e322] [cursor=pointer]:
+                - /url: /digital-twin-center
+                - img [ref=e323]
+                - generic [ref=e326]: Digital Twin Simulation
+            - listitem [ref=e327]:
+              - link "Autonomous Risk Center" [ref=e328] [cursor=pointer]:
+                - /url: /autonomous-risk-center
+                - img [ref=e329]
+                - generic [ref=e332]: Autonomous Risk Center
+            - listitem [ref=e333]:
+              - link "AI Decisioning Center" [ref=e334] [cursor=pointer]:
+                - /url: /ai-decisioning-center
+                - img [ref=e335]
+                - generic [ref=e347]: AI Decisioning Center
+            - listitem [ref=e348]:
+              - link "Integration Marketplace" [ref=e349] [cursor=pointer]:
+                - /url: /integration-marketplace
+                - img [ref=e350]
+                - generic [ref=e352]: Integration Marketplace
+            - listitem [ref=e353]:
+              - link "Board Reporting Center" [ref=e354] [cursor=pointer]:
+                - /url: /board-reporting-center
+                - img [ref=e355]
+                - generic [ref=e358]: Board Reporting Center
+            - listitem [ref=e359]:
+              - link "Event Streaming Center" [ref=e360] [cursor=pointer]:
+                - /url: /event-streaming-center
+                - img [ref=e361]
+                - generic [ref=e363]: Event Streaming Center
+            - listitem [ref=e364]:
+              - link "Operations Center" [ref=e365] [cursor=pointer]:
+                - /url: /operations-center
+                - img [ref=e366]
+                - generic [ref=e377]: Operations Center
+            - listitem [ref=e378]:
+              - link "Risk Intelligence Hub" [ref=e379] [cursor=pointer]:
+                - /url: /risk-intelligence
+                - img [ref=e380]
+                - generic [ref=e390]: Risk Intelligence Hub
+            - listitem [ref=e391]:
+              - link "Alerts" [ref=e392] [cursor=pointer]:
+                - /url: /alerts
+                - img [ref=e393]
+                - generic [ref=e396]: Alerts
+            - listitem [ref=e397]:
+              - link "Case Management" [ref=e398] [cursor=pointer]:
+                - /url: /cms/cases
+                - img [ref=e399]
+                - generic [ref=e402]: Case Management
+            - listitem [ref=e403]:
+              - link "Case Workflow" [ref=e404] [cursor=pointer]:
+                - /url: /cms/workflow
+                - img [ref=e405]
+                - generic [ref=e409]: Case Workflow
+            - listitem [ref=e410]:
+              - link "Reports" [ref=e411] [cursor=pointer]:
+                - /url: /reports
+                - img [ref=e412]
+                - generic [ref=e415]: Reports
+            - listitem [ref=e416]:
+              - link "Report Builder" [ref=e417] [cursor=pointer]:
+                - /url: /reports/builder
+                - img [ref=e418]
+                - generic [ref=e421]: Report Builder
+            - listitem [ref=e422]:
+              - link "Export History" [ref=e423] [cursor=pointer]:
+                - /url: /admin/exports
+                - img [ref=e424]
+                - generic [ref=e428]: Export History
+            - listitem [ref=e429]:
+              - link "Analytics" [ref=e430] [cursor=pointer]:
+                - /url: /analytics
+                - img [ref=e431]
+                - generic [ref=e434]: Analytics
+            - listitem [ref=e435]:
+              - link "Scenario" [ref=e436] [cursor=pointer]:
+                - /url: /scenario
+                - img [ref=e437]
+                - generic [ref=e439]: Scenario
+            - listitem [ref=e440]:
+              - link "Case scenarios" [ref=e441] [cursor=pointer]:
+                - /url: /admin/case-scenarios
+                - img [ref=e442]
+                - generic [ref=e444]: Case scenarios
+            - listitem [ref=e445]:
+              - link "Notification dispatches" [ref=e446] [cursor=pointer]:
+                - /url: /admin/notification-dispatches
+                - img [ref=e447]
+                - generic [ref=e450]: Notification dispatches
+        - generic [ref=e451]:
+          - button "AI Workbench" [expanded] [ref=e452] [cursor=pointer]:
+            - generic [ref=e453]:
+              - img [ref=e454]
+              - generic [ref=e457]: AI Workbench
+            - img [ref=e458]
+          - list [ref=e460]:
+            - listitem [ref=e461]:
+              - link "AI Workbench" [ref=e462] [cursor=pointer]:
+                - /url: /ai/workbench
+                - img [ref=e463]
+                - generic [ref=e466]: AI Workbench
+            - listitem [ref=e467]:
+              - link "Explainability" [ref=e468] [cursor=pointer]:
+                - /url: /ai/workbench/explainability
+                - img [ref=e469]
+                - generic [ref=e473]: Explainability
+            - listitem [ref=e474]:
+              - link "Model Registry" [ref=e475] [cursor=pointer]:
+                - /url: /ai/registry
+                - img [ref=e476]
+                - generic [ref=e486]: Model Registry
+            - listitem [ref=e487]:
+              - link "Experiment Tracking" [ref=e488] [cursor=pointer]:
+                - /url: /ai/experiments
+                - img [ref=e489]
+                - generic [ref=e491]: Experiment Tracking
+            - listitem [ref=e492]:
+              - link "Drift Detection" [ref=e493] [cursor=pointer]:
+                - /url: /ai/drift
+                - img [ref=e494]
+                - generic [ref=e496]: Drift Detection
+            - listitem [ref=e497]:
+              - link "AI Insights" [ref=e498] [cursor=pointer]:
+                - /url: /ai/insights
+                - img [ref=e499]
+                - generic [ref=e511]: AI Insights
+            - listitem [ref=e512]:
+              - link "Feature Store" [ref=e513] [cursor=pointer]:
+                - /url: /admin/feature-store
+                - img [ref=e514]
+                - generic [ref=e518]: Feature Store
+            - listitem [ref=e519]:
+              - link "AI Governance Center" [ref=e520] [cursor=pointer]:
+                - /url: /ai/governance
+                - img [ref=e521]
+                - generic [ref=e524]: AI Governance Center
+        - generic [ref=e525]:
+          - button "Configuration" [expanded] [ref=e526] [cursor=pointer]:
+            - generic [ref=e527]:
+              - img [ref=e528]
+              - generic [ref=e539]: Configuration
+            - img [ref=e540]
+          - list [ref=e542]:
+            - listitem [ref=e543]:
+              - link "Master Setup" [ref=e544] [cursor=pointer]:
+                - /url: /admin/master-setup
+                - img [ref=e545]
+                - generic [ref=e547]: Master Setup
+            - listitem [ref=e548]:
+              - link "Governance Center" [ref=e549] [cursor=pointer]:
+                - /url: /admin/governance
+                - img [ref=e550]
+                - generic [ref=e553]: Governance Center
+            - listitem [ref=e554]:
+              - link "Risk Score Config" [ref=e555] [cursor=pointer]:
+                - /url: /admin/risk-score-config
+                - img [ref=e556]
+                - generic [ref=e560]: Risk Score Config
+            - listitem [ref=e561]:
+              - link "Alert Classification" [ref=e562] [cursor=pointer]:
+                - /url: /admin/alert-classification
+                - img [ref=e563]
+                - generic [ref=e565]: Alert Classification
+            - listitem [ref=e566]:
+              - link "Case Management Setup" [ref=e567] [cursor=pointer]:
+                - /url: /admin/case-types
+                - img [ref=e568]
+                - generic [ref=e571]: Case Management Setup
+            - listitem [ref=e572]:
+              - link "Job & Scheduler" [ref=e573] [cursor=pointer]:
+                - /url: /admin/job-scheduler
+                - img [ref=e574]
+                - generic [ref=e577]: Job & Scheduler
+            - listitem [ref=e578]:
+              - link "Access Control" [ref=e579] [cursor=pointer]:
+                - /url: /admin/access-control
+                - img [ref=e580]
+                - generic [ref=e584]: Access Control
+            - listitem [ref=e585]:
+              - link "Rule Center" [ref=e586] [cursor=pointer]:
+                - /url: /rule-center
+                - img [ref=e587]
+                - generic [ref=e598]: Rule Center
+            - listitem [ref=e599]:
+              - link "Thresholds & Limits" [ref=e600] [cursor=pointer]:
+                - /url: /admin/thresholds-limits
+                - img [ref=e601]
+                - generic [ref=e604]: Thresholds & Limits
+            - listitem [ref=e605]:
+              - link "Workflows" [ref=e606] [cursor=pointer]:
+                - /url: /admin/workflows
+                - img [ref=e607]
+                - generic [ref=e611]: Workflows
+            - listitem [ref=e612]:
+              - link "Integrations" [ref=e613] [cursor=pointer]:
+                - /url: /admin/integrations
+                - img [ref=e614]
+                - generic [ref=e616]: Integrations
+            - listitem [ref=e617]:
+              - link "Webhooks" [ref=e618] [cursor=pointer]:
+                - /url: /admin/webhooks
+                - img [ref=e619]
+                - generic [ref=e623]: Webhooks
+        - generic [ref=e624]:
+          - button "Admin" [expanded] [ref=e625] [cursor=pointer]:
+            - generic [ref=e626]:
+              - img [ref=e627]
+              - generic [ref=e630]: Admin
+            - img [ref=e631]
+          - list [ref=e633]:
+            - listitem [ref=e634]:
+              - link "Users" [ref=e635] [cursor=pointer]:
+                - /url: /admin/users
+                - img [ref=e636]
+                - generic [ref=e640]: Users
+            - listitem [ref=e641]:
+              - link "Security Activity Center" [ref=e642] [cursor=pointer]:
+                - /url: /admin/security
+                - img [ref=e643]
+                - generic [ref=e646]: Security Activity Center
+            - listitem [ref=e647]:
+              - link "IAM Center" [ref=e648] [cursor=pointer]:
+                - /url: /admin/iam
+                - img [ref=e649]
+                - generic [ref=e661]: IAM Center
+            - listitem [ref=e662]:
+              - link "Audit Center" [ref=e663] [cursor=pointer]:
+                - /url: /audit-center
+                - img [ref=e664]
+                - generic [ref=e666]: Audit Center
+            - listitem [ref=e667]:
+              - link "Testing Hub" [ref=e668] [cursor=pointer]:
+                - /url: /admin/testing-hub
+                - img [ref=e669]
+                - generic [ref=e671]: Testing Hub
+            - listitem [ref=e672]:
+              - link "Glossary" [ref=e673] [cursor=pointer]:
+                - /url: /glossary
+                - img [ref=e674]
+                - generic [ref=e676]: Glossary
+            - listitem [ref=e677]:
+              - link "Tenants" [ref=e678] [cursor=pointer]:
+                - /url: /admin/tenants
+                - img [ref=e679]
+                - generic [ref=e683]: Tenants
+            - listitem [ref=e684]:
+              - link "Service clients" [ref=e685] [cursor=pointer]:
+                - /url: /admin/service-clients
+                - img [ref=e686]
+                - generic [ref=e690]: Service clients
+            - listitem [ref=e691]:
+              - link "User access override" [ref=e692] [cursor=pointer]:
+                - /url: /admin/user-access-override
+                - img [ref=e693]
+                - generic [ref=e696]: User access override
+            - listitem [ref=e697]:
+              - link "Escalation worker" [ref=e698] [cursor=pointer]:
+                - /url: /admin/escalation-worker
+                - img [ref=e699]
+                - generic [ref=e702]: Escalation worker
+            - listitem [ref=e703]:
+              - link "Recovery Center" [ref=e704] [cursor=pointer]:
+                - /url: /recovery-center
+                - img [ref=e705]
+                - generic [ref=e708]: Recovery Center
+  - generic [ref=e709]:
+    - banner [ref=e710]:
+      - button "Open command palette" [ref=e712] [cursor=pointer]:
+        - img [ref=e713]
+        - generic [ref=e716]: Search…
+        - generic [ref=e717]: ⌘K
+      - generic [ref=e718]:
+        - generic [ref=e719]:
+          - radiogroup "Vertical mode" [ref=e720]:
+            - radio "BANK" [checked] [ref=e721] [cursor=pointer]:
+              - img [ref=e722]
+              - text: BANK
+            - radio "INSURANCE" [ref=e725] [cursor=pointer]:
+              - img [ref=e726]
+              - text: INSURANCE
+          - generic [ref=e729]:
+            - img [ref=e730]
+            - generic [ref=e733]: Language
+            - combobox "Language" [ref=e734]:
+              - option "English" [selected]
+              - option "हिन्दी"
+              - option "རྫོང་ཁ"
+              - option "नेपाली"
+        - button "Notifications (0 unread, 0 active scenarios)" [ref=e736] [cursor=pointer]:
+          - img [ref=e737]
+        - button "AA Alice Mwangi admin" [ref=e743] [cursor=pointer]:
+          - generic [ref=e744]: AA
+          - generic [ref=e745]:
+            - paragraph [ref=e746]: Alice Mwangi
+            - paragraph [ref=e747]: admin
+          - img [ref=e748]
+    - main [ref=e750]:
+      - generic [ref=e751]:
+        - generic [ref=e752]:
+          - generic [ref=e755]:
+            - heading "Executive Risk Cockpit" [level=1] [ref=e756]
+            - paragraph [ref=e757]: CEO · CRO · COO · CFO · Board · Country Heads · Executive Leadership. Read-only enterprise risk intelligence.
+          - button "Export" [ref=e759] [cursor=pointer]:
+            - img [ref=e760]
+            - text: Export
+        - generic [ref=e764]:
+          - img [ref=e765]
+          - generic [ref=e767]:
+            - generic [ref=e768]: Executive-only — additive cockpit (existing dashboards untouched).
+            - paragraph [ref=e769]: "8 sections composed from the existing widget registry + dedicated executive resolvers. Every value resolves from the same M15 audit chain, M9.3 maker-checker workflow, and Recovery / Audit / Governance / IAM centers — zero parallel data storage. Production swap: each resolver's body becomes a BFF query against the corresponding mart / store."
+        - generic [ref=e770]:
+          - heading "Enterprise Risk Overview" [level=2] [ref=e772]
+          - generic [ref=e773]:
+            - link "Enterprise Risk Score 52 ↓ 5.2 pts vs last month" [ref=e774] [cursor=pointer]:
+              - /url: /executive-cockpit
+              - generic [ref=e775]:
+                - paragraph [ref=e776]: Enterprise Risk Score
+                - paragraph [ref=e777]: "52"
+                - generic [ref=e778]: ↓ 5.2 pts vs last month
+            - link "Portfolio Health 72 ↑ 0.9 pts vs last quarter" [ref=e779] [cursor=pointer]:
+              - /url: /analytics
+              - generic [ref=e780]:
+                - paragraph [ref=e781]: Portfolio Health
+                - paragraph [ref=e782]: "72"
+                - generic [ref=e783]: ↑ 0.9 pts vs last quarter
+            - link "Total Alerts 519 last 7d" [ref=e784] [cursor=pointer]:
+              - /url: /alerts
+              - generic [ref=e785]:
+                - paragraph [ref=e786]: Total Alerts
+                - paragraph [ref=e787]: "519"
+                - generic [ref=e788]: last 7d
+            - link "Open Cases 58 ↓ 8.3% vs last week" [ref=e789] [cursor=pointer]:
+              - /url: /cms/cases
+              - generic [ref=e790]:
+                - paragraph [ref=e791]: Open Cases
+                - paragraph [ref=e792]: "58"
+                - generic [ref=e793]: ↓ 8.3% vs last week
+            - link "Fraud Exposure (KES) ₹19.1 Cr ↓ 2.3% MoM" [ref=e794] [cursor=pointer]:
+              - /url: /executive-cockpit
+              - generic [ref=e795]:
+                - paragraph [ref=e796]: Fraud Exposure (KES)
+                - paragraph [ref=e797]: ₹19.1 Cr
+                - generic [ref=e798]: ↓ 2.3% MoM
+            - link "Compliance Score 93.3% target 90%" [ref=e799] [cursor=pointer]:
+              - /url: /audit-center
+              - generic [ref=e800]:
+                - paragraph [ref=e801]: Compliance Score
+                - paragraph [ref=e802]: 93.3%
+                - generic [ref=e803]: target 90%
+            - link "Recovery Rate 90.0% target 88%" [ref=e804] [cursor=pointer]:
+              - /url: /recovery-center/analytics
+              - generic [ref=e805]:
+                - paragraph [ref=e806]: Recovery Rate
+                - paragraph [ref=e807]: 90.0%
+                - generic [ref=e808]: target 88%
+        - generic [ref=e809]:
+          - heading "Risk Heatmap" [level=2] [ref=e811]
+          - tablist [ref=e812]:
+            - tab "Country Risk Heatmap" [selected] [ref=e813] [cursor=pointer]
+            - tab "Tenant Risk Heatmap" [ref=e814] [cursor=pointer]
+            - tab "Branch Risk Heatmap" [ref=e815] [cursor=pointer]
+            - tab "Sector Risk Heatmap" [ref=e816] [cursor=pointer]
+          - list [ref=e817]:
+            - listitem [ref=e818]:
+              - generic [ref=e819]:
+                - heading "India" [level=4] [ref=e820]
+                - generic [ref=e821]: critical
+              - generic [ref=e822]: "88"
+              - paragraph [ref=e823]: cohort 8,784
+            - listitem [ref=e824]:
+              - generic [ref=e825]:
+                - heading "Nepal" [level=4] [ref=e826]
+                - generic [ref=e827]: critical
+              - generic [ref=e828]: "99"
+              - paragraph [ref=e829]: cohort 1,202
+            - listitem [ref=e830]:
+              - generic [ref=e831]:
+                - heading "Bhutan" [level=4] [ref=e832]
+                - generic [ref=e833]: critical
+              - generic [ref=e834]: "92"
+              - paragraph [ref=e835]: cohort 7,346
+            - listitem [ref=e836]:
+              - generic [ref=e837]:
+                - heading "Bangladesh" [level=4] [ref=e838]
+                - generic [ref=e839]: critical
+              - generic [ref=e840]: "85"
+              - paragraph [ref=e841]: cohort 9,331
+            - listitem [ref=e842]:
+              - generic [ref=e843]:
+                - heading "Sri Lanka" [level=4] [ref=e844]
+                - generic [ref=e845]: low
+              - generic [ref=e846]: "29"
+              - paragraph [ref=e847]: cohort 11,662
+            - listitem [ref=e848]:
+              - generic [ref=e849]:
+                - heading "Kenya" [level=4] [ref=e850]
+                - generic [ref=e851]: low
+              - generic [ref=e852]: "10"
+              - paragraph [ref=e853]: cohort 6,869
+            - listitem [ref=e854]:
+              - generic [ref=e855]:
+                - heading "Uganda" [level=4] [ref=e856]
+                - generic [ref=e857]: high
+              - generic [ref=e858]: "61"
+              - paragraph [ref=e859]: cohort 4,556
+            - listitem [ref=e860]:
+              - generic [ref=e861]:
+                - heading "Tanzania" [level=4] [ref=e862]
+                - generic [ref=e863]: critical
+              - generic [ref=e864]: "97"
+              - paragraph [ref=e865]: cohort 9,527
+        - generic [ref=e866]:
+          - heading "Top Risk Exposures" [level=2] [ref=e868]
+          - tablist [ref=e869]:
+            - tab "Top 10 borrowers" [selected] [ref=e870] [cursor=pointer]
+            - tab "Top 10 portfolios" [ref=e871] [cursor=pointer]
+            - tab "Top 10 policies" [ref=e872] [cursor=pointer]
+            - tab "Top 10 fraud cases" [ref=e873] [cursor=pointer]
+          - list [ref=e874]:
+            - listitem [ref=e875]:
+              - generic [ref=e876]:
+                - generic [ref=e877]:
+                  - generic [ref=e878]: "#1"
+                  - generic [ref=e879]:
+                    - generic [ref=e880]: Aarav Verma
+                    - generic [ref=e881]: CUST-76075 · income drop
+                - generic [ref=e882]:
+                  - generic [ref=e883]: ₹66.9L
+                  - generic [ref=e884]: "75"
+            - listitem [ref=e885]:
+              - generic [ref=e886]:
+                - generic [ref=e887]:
+                  - generic [ref=e888]: "#2"
+                  - generic [ref=e889]:
+                    - generic [ref=e890]: Ananya Sharma
+                    - generic [ref=e891]: CUST-65180 · rising DPD · bureau score fell
+                - generic [ref=e892]:
+                  - generic [ref=e893]: ₹39.7L
+                  - generic [ref=e894]: "97"
+            - listitem [ref=e895]:
+              - generic [ref=e896]:
+                - generic [ref=e897]:
+                  - generic [ref=e898]: "#3"
+                  - generic [ref=e899]:
+                    - generic [ref=e900]: Priya Reddy
+                    - generic [ref=e901]: CUST-87612 · income drop
+                - generic [ref=e902]:
+                  - generic [ref=e903]: ₹82.1L
+                  - generic [ref=e904]: "81"
+            - listitem [ref=e905]:
+              - generic [ref=e906]:
+                - generic [ref=e907]:
+                  - generic [ref=e908]: "#4"
+                  - generic [ref=e909]:
+                    - generic [ref=e910]: Ananya Verma
+                    - generic [ref=e911]: CUST-38720 · rising DPD · bureau score fell
+                - generic [ref=e912]:
+                  - generic [ref=e913]: ₹26.8L
+                  - generic [ref=e914]: "79"
+            - listitem [ref=e915]:
+              - generic [ref=e916]:
+                - generic [ref=e917]:
+                  - generic [ref=e918]: "#5"
+                  - generic [ref=e919]:
+                    - generic [ref=e920]: Priya Reddy
+                    - generic [ref=e921]: CUST-38630 · utilisation > 95%
+                - generic [ref=e922]:
+                  - generic [ref=e923]: ₹25.8L
+                  - generic [ref=e924]: "87"
+            - listitem [ref=e925]:
+              - generic [ref=e926]:
+                - generic [ref=e927]:
+                  - generic [ref=e928]: "#6"
+                  - generic [ref=e929]:
+                    - generic [ref=e930]: Rajesh Khan
+                    - generic [ref=e931]: CUST-70954 · bureau score fell
+                - generic [ref=e932]:
+                  - generic [ref=e933]: ₹83.5L
+                  - generic [ref=e934]: "78"
+            - listitem [ref=e935]:
+              - generic [ref=e936]:
+                - generic [ref=e937]:
+                  - generic [ref=e938]: "#7"
+                  - generic [ref=e939]:
+                    - generic [ref=e940]: Sneha Mehta
+                    - generic [ref=e941]: CUST-76129 · bureau score fell · sector downturn
+                - generic [ref=e942]:
+                  - generic [ref=e943]: ₹79.9L
+                  - generic [ref=e944]: "97"
+            - listitem [ref=e945]:
+              - generic [ref=e946]:
+                - generic [ref=e947]:
+                  - generic [ref=e948]: "#8"
+                  - generic [ref=e949]:
+                    - generic [ref=e950]: Sneha Reddy
+                    - generic [ref=e951]: CUST-84483 · bureau score fell · utilisation > 95%
+                - generic [ref=e952]:
+                  - generic [ref=e953]: ₹30.0L
+                  - generic [ref=e954]: "78"
+            - listitem [ref=e955]:
+              - generic [ref=e956]:
+                - generic [ref=e957]:
+                  - generic [ref=e958]: "#9"
+                  - generic [ref=e959]:
+                    - generic [ref=e960]: Priya Nair
+                    - generic [ref=e961]: CUST-84632 · bureau score fell · rising DPD
+                - generic [ref=e962]:
+                  - generic [ref=e963]: ₹80.0L
+                  - generic [ref=e964]: "81"
+            - listitem [ref=e965]:
+              - generic [ref=e966]:
+                - generic [ref=e967]:
+                  - generic [ref=e968]: "#10"
+                  - generic [ref=e969]:
+                    - generic [ref=e970]: Sneha Sharma
+                    - generic [ref=e971]: CUST-94616 · sector downturn
+                - generic [ref=e972]:
+                  - generic [ref=e973]: ₹79.7L
+                  - generic [ref=e974]: "93"
+        - generic [ref=e975]:
+          - heading "Predictive Intelligence" [level=2] [ref=e977]
+          - list [ref=e978]:
+            - listitem [ref=e979]:
+              - generic [ref=e980]:
+                - heading "Expected NPA Growth" [level=4] [ref=e981]
+                - generic [ref=e982]: info
+              - generic [ref=e983]:
+                - generic [ref=e984]: +2.3%
+                - img [ref=e985]
+              - paragraph [ref=e988]:
+                - text: Forecast vs trailing-3 mean · confidence 92% · trend
+                - code [ref=e989]: rising
+              - paragraph [ref=e1000]: Solid = actual · Faded = forecast
+            - listitem [ref=e1001]:
+              - generic [ref=e1002]:
+                - heading "Expected Policy Lapse Growth" [level=4] [ref=e1003]
+                - generic [ref=e1004]: info
+              - generic [ref=e1005]:
+                - generic [ref=e1006]: "-8.7%"
+                - img [ref=e1007]
+              - paragraph [ref=e1010]:
+                - text: Forecast vs trailing-3 mean · confidence 82% · trend
+                - code [ref=e1011]: falling
+              - paragraph [ref=e1022]: Solid = actual · Faded = forecast
+            - listitem [ref=e1023]:
+              - generic [ref=e1024]:
+                - heading "Fraud Trend Forecast" [level=4] [ref=e1025]
+                - generic [ref=e1026]: warning
+              - generic [ref=e1027]:
+                - generic [ref=e1028]: +6%
+                - img [ref=e1029]
+              - paragraph [ref=e1032]:
+                - text: Forecast vs trailing-3 mean · confidence 72% · trend
+                - code [ref=e1033]: rising
+              - paragraph [ref=e1044]: Solid = actual · Faded = forecast
+            - listitem [ref=e1045]:
+              - generic [ref=e1046]:
+                - heading "Compliance Risk Forecast" [level=4] [ref=e1047]
+                - generic [ref=e1048]: info
+              - generic [ref=e1050]: +1.1%
+              - paragraph [ref=e1051]:
+                - text: Forecast vs trailing-3 mean · confidence 76% · trend
+                - code [ref=e1052]: flat
+              - paragraph [ref=e1063]: Solid = actual · Faded = forecast
+            - listitem [ref=e1064]:
+              - generic [ref=e1065]:
+                - heading "Recovery Rate Forecast" [level=4] [ref=e1066]
+                - generic [ref=e1067]: info
+              - generic [ref=e1069]: "-1.4%"
+              - paragraph [ref=e1070]:
+                - text: Forecast vs trailing-3 mean · confidence 81% · trend
+                - code [ref=e1071]: flat
+              - paragraph [ref=e1082]: Solid = actual · Faded = forecast
+        - generic [ref=e1083]:
+          - heading "AI Executive Briefing" [level=2] [ref=e1085]
+          - tablist [ref=e1086]:
+            - tab "Daily summary" [ref=e1087] [cursor=pointer]
+            - tab "Weekly summary" [ref=e1088] [cursor=pointer]
+            - tab "Monthly summary" [selected] [ref=e1089] [cursor=pointer]
+          - generic [ref=e1090]:
+            - generic [ref=e1091]:
+              - img [ref=e1092]
+              - generic [ref=e1094]: May 2026
+            - paragraph [ref=e1095]: "M-o-M view: the recovery workflow upgrade is paying off; underwriting deviation under control."
+            - list [ref=e1096]:
+              - listitem [ref=e1097]:
+                - generic [ref=e1098]:
+                  - img [ref=e1099]
+                  - generic [ref=e1102]: Solvency ratio
+                - paragraph [ref=e1103]: Solvency improved to 218% (IRDAI floor 150%, internal target 200%).
+                - link "Investigate" [ref=e1104] [cursor=pointer]:
+                  - /url: /insurance/solvency
+                  - text: Investigate
+                  - img [ref=e1105]
+              - listitem [ref=e1107]:
+                - generic [ref=e1108]:
+                  - img [ref=e1109]
+                  - generic [ref=e1112]: Claims anomaly cluster
+                - paragraph [ref=e1113]: 8 claims this week share WAITING_PERIOD_BREACH + AMOUNT_DEVIATION_30PCT fingerprint.
+                - link "Investigate" [ref=e1114] [cursor=pointer]:
+                  - /url: /insurance/claims-anomaly
+                  - text: Investigate
+                  - img [ref=e1115]
+              - listitem [ref=e1117]:
+                - generic [ref=e1118]:
+                  - img [ref=e1119]
+                  - generic [ref=e1122]: Recovery rate
+                - paragraph [ref=e1123]: Recovery rate climbed to 94.2% (target 90%) — Recovery Center workflow adoption driving lift.
+                - link "Investigate" [ref=e1124] [cursor=pointer]:
+                  - /url: /recovery-center/analytics
+                  - text: Investigate
+                  - img [ref=e1125]
+              - listitem [ref=e1127]:
+                - generic [ref=e1128]:
+                  - img [ref=e1129]
+                  - generic [ref=e1132]: Maker-checker SLA
+                - paragraph [ref=e1133]: 6 case maker-checker approvals are within 24h of SLA breach.
+                - link "Investigate" [ref=e1134] [cursor=pointer]:
+                  - /url: /cms/workflow
+                  - text: Investigate
+                  - img [ref=e1135]
+              - listitem [ref=e1137]:
+                - generic [ref=e1138]:
+                  - img [ref=e1139]
+                  - generic [ref=e1145]: Country diversification
+                - paragraph [ref=e1146]: Cross-country diversification index flat at 0.67 — no shift this period.
+                - link "Investigate" [ref=e1147] [cursor=pointer]:
+                  - /url: /admin/governance/organization
+                  - text: Investigate
+                  - img [ref=e1148]
+              - listitem [ref=e1150]:
+                - generic [ref=e1151]:
+                  - img [ref=e1152]
+                  - generic [ref=e1155]: Branch concentration risk
+                - paragraph [ref=e1156]: Top 5 branches now hold 38% of high-risk exposure (was 31% last quarter).
+                - link "Investigate" [ref=e1157] [cursor=pointer]:
+                  - /url: /branch-heatmap
+                  - text: Investigate
+                  - img [ref=e1158]
+            - paragraph [ref=e1160]:
+              - strong [ref=e1161]: "Recommended action:"
+              - text: Direct the AI/ML lead to action the fraud-LightGBM drift retraining now.
+        - generic [ref=e1162]:
+          - heading "Board Reporting Hub" [level=2] [ref=e1164]
+          - paragraph [ref=e1165]: Generate executive + regulatory + board-pack reports. Reuses the existing T4.6 self-service report builder pipeline (CSV / PDF / Excel) so output formats stay consistent with the rest of the platform.
+          - list [ref=e1166]:
+            - listitem [ref=e1167]:
+              - generic [ref=e1169]:
+                - heading "Executive Summary" [level=4] [ref=e1170]:
+                  - img [ref=e1171]
+                  - text: Executive Summary
+                - paragraph [ref=e1176]: Cockpit KPI snapshot + AI briefing + top-10 exposures.
+              - generic [ref=e1177]:
+                - generic [ref=e1178]: on_demand
+                - generic [ref=e1179]: PDF
+                - generic [ref=e1180]: XLSX
+              - link "Open in Report Builder" [ref=e1181] [cursor=pointer]:
+                - /url: /reports/builder
+                - text: Open in Report Builder
+                - img [ref=e1182]
+            - listitem [ref=e1184]:
+              - generic [ref=e1186]:
+                - heading "Quarterly Board Pack" [level=4] [ref=e1187]:
+                  - img [ref=e1188]
+                  - text: Quarterly Board Pack
+                - paragraph [ref=e1193]: 40-slide board deck — risk / portfolio / compliance / AI.
+              - generic [ref=e1194]:
+                - generic [ref=e1195]: quarterly
+                - generic [ref=e1196]: PDF
+              - link "Open in Report Builder" [ref=e1197] [cursor=pointer]:
+                - /url: /reports/builder
+                - text: Open in Report Builder
+                - img [ref=e1198]
+            - listitem [ref=e1200]:
+              - generic [ref=e1202]:
+                - heading "RBI Quarterly Pack" [level=4] [ref=e1203]:
+                  - img [ref=e1204]
+                  - text: RBI Quarterly Pack
+                - paragraph [ref=e1209]: RBI Master Direction on Banking Operations quarterly pack.
+              - generic [ref=e1210]:
+                - generic [ref=e1211]: quarterly
+                - generic [ref=e1212]: PDF
+                - generic [ref=e1213]: XLSX
+              - link "Open in Report Builder" [ref=e1214] [cursor=pointer]:
+                - /url: /reports/builder?source=recovery_records
+                - text: Open in Report Builder
+                - img [ref=e1215]
+            - listitem [ref=e1217]:
+              - generic [ref=e1219]:
+                - heading "IRDAI Quarterly Pack" [level=4] [ref=e1220]:
+                  - img [ref=e1221]
+                  - text: IRDAI Quarterly Pack
+                - paragraph [ref=e1226]: IRDAI Form-K + solvency + persistency disclosures pack.
+              - generic [ref=e1227]:
+                - generic [ref=e1228]: quarterly
+                - generic [ref=e1229]: PDF
+                - generic [ref=e1230]: XLSX
+              - link "Open in Report Builder" [ref=e1231] [cursor=pointer]:
+                - /url: /reports/builder
+                - text: Open in Report Builder
+                - img [ref=e1232]
+            - listitem [ref=e1234]:
+              - generic [ref=e1236]:
+                - heading "Risk Profile Snapshot" [level=4] [ref=e1237]:
+                  - img [ref=e1238]
+                  - text: Risk Profile Snapshot
+                - paragraph [ref=e1243]: Customer + portfolio risk profile rollup for a window.
+              - generic [ref=e1244]:
+                - generic [ref=e1245]: on_demand
+                - generic [ref=e1246]: PDF
+                - generic [ref=e1247]: XLSX
+                - generic [ref=e1248]: CSV
+              - link "Open in Report Builder" [ref=e1249] [cursor=pointer]:
+                - /url: /reports/builder
+                - text: Open in Report Builder
+                - img [ref=e1250]
+            - listitem [ref=e1252]:
+              - generic [ref=e1254]:
+                - heading "Recovery Performance" [level=4] [ref=e1255]:
+                  - img [ref=e1256]
+                  - text: Recovery Performance
+                - paragraph [ref=e1261]: Restore + purge + approval timeline (M15 chain pivot).
+              - generic [ref=e1262]:
+                - generic [ref=e1263]: monthly
+                - generic [ref=e1264]: PDF
+                - generic [ref=e1265]: XLSX
+                - generic [ref=e1266]: CSV
+              - link "Open in Report Builder" [ref=e1267] [cursor=pointer]:
+                - /url: /reports/builder?source=recovery_actions
+                - text: Open in Report Builder
+                - img [ref=e1268]
+            - listitem [ref=e1270]:
+              - generic [ref=e1272]:
+                - heading "Fraud Investigation Summary" [level=4] [ref=e1273]:
+                  - img [ref=e1274]
+                  - text: Fraud Investigation Summary
+                - paragraph [ref=e1279]: Open + closed fraud investigations with verdicts.
+              - generic [ref=e1280]:
+                - generic [ref=e1281]: monthly
+                - generic [ref=e1282]: PDF
+                - generic [ref=e1283]: XLSX
+              - link "Open in Report Builder" [ref=e1284] [cursor=pointer]:
+                - /url: /reports/builder
+                - text: Open in Report Builder
+                - img [ref=e1285]
+        - generic [ref=e1287]:
+          - heading "Strategic KPI Center" [level=2] [ref=e1289]
+          - list [ref=e1290]:
+            - listitem [ref=e1291]:
+              - generic [ref=e1292]:
+                - generic [ref=e1293]:
+                  - heading "Risk Adjusted Return (RaR)" [level=4] [ref=e1294]
+                  - paragraph [ref=e1295]: Target ≥ 15% for tier-1 banking ops
+                - generic [ref=e1296]: green
+              - generic [ref=e1297]:
+                - generic [ref=e1298]: 15.0%
+                - generic [ref=e1299]: +6.8%
+                - img [ref=e1300]
+            - listitem [ref=e1303]:
+              - generic [ref=e1304]:
+                - generic [ref=e1305]:
+                  - heading "Capital At Risk (CaR)" [level=4] [ref=e1306]
+                  - paragraph [ref=e1307]: RBI internal cap 15%
+                - generic [ref=e1308]: amber
+              - generic [ref=e1309]:
+                - generic [ref=e1310]: 11.5%
+                - generic [ref=e1311]: +3.1%
+                - img [ref=e1312]
+            - listitem [ref=e1315]:
+              - generic [ref=e1316]:
+                - generic [ref=e1317]:
+                  - heading "Portfolio Stability Index" [level=4] [ref=e1318]
+                  - paragraph [ref=e1319]: Internal composite stability score
+                - generic [ref=e1320]: green
+              - generic [ref=e1321]:
+                - generic [ref=e1322]: 88/100
+                - generic [ref=e1323]: +0.1%
+            - listitem [ref=e1324]:
+              - generic [ref=e1325]:
+                - generic [ref=e1326]:
+                  - heading "Recovery Efficiency" [level=4] [ref=e1327]
+                  - paragraph [ref=e1328]: Target ≥ 85% across last 30 days
+                - generic [ref=e1329]: green
+              - generic [ref=e1330]:
+                - generic [ref=e1331]: 94.9%
+                - generic [ref=e1332]: "-1.1%"
+            - listitem [ref=e1333]:
+              - generic [ref=e1334]:
+                - generic [ref=e1335]:
+                  - heading "Compliance Health" [level=4] [ref=e1336]
+                  - paragraph [ref=e1337]: Audit chain + access reviews + maker-checker SLA
+                - generic [ref=e1338]: red
+              - generic [ref=e1339]:
+                - generic [ref=e1340]: 98/100
+                - generic [ref=e1341]: "-6.2%"
+                - img [ref=e1342]
+            - listitem [ref=e1345]:
+              - generic [ref=e1346]:
+                - generic [ref=e1347]:
+                  - heading "Fraud Loss Avoidance" [level=4] [ref=e1348]
+                  - paragraph [ref=e1349]: ₹ value of attempted fraud blocked
+                - generic [ref=e1350]: amber
+              - generic [ref=e1351]:
+                - generic [ref=e1352]: 22 Cr
+                - generic [ref=e1353]: "-3.5%"
+                - img [ref=e1354]
+        - generic [ref=e1357]:
+          - heading "Executive Actions" [level=2] [ref=e1359]
+          - paragraph [ref=e1360]:
+            - text: Each action writes an event to the M15 audit chain when fired (this is a UI-only handler today; BFF wiring lands in the follow-up commit per
+            - code [ref=e1361]: docs/executive-risk-cockpit.md §6
+            - text: ).
+          - generic [ref=e1362]:
+            - button "Escalate Risk" [ref=e1363] [cursor=pointer]:
+              - img [ref=e1364]
+              - text: Escalate Risk
+            - button "Launch Investigation" [ref=e1366] [cursor=pointer]:
+              - img [ref=e1367]
+              - text: Launch Investigation
+            - button "Trigger Review" [ref=e1370] [cursor=pointer]:
+              - img [ref=e1371]
+              - text: Trigger Review
+            - button "Export Report" [ref=e1377] [cursor=pointer]:
+              - img [ref=e1378]
+              - text: Export Report
+            - button "Notify Leadership" [ref=e1381] [cursor=pointer]:
+              - img [ref=e1382]
+              - text: Notify Leadership
+        - generic [ref=e1386]:
+          - img [ref=e1387]
+          - link "Role-Based Dashboard" [ref=e1389] [cursor=pointer]:
+            - /url: /dashboards/role-based
+          - generic [ref=e1390]: ·
+          - link "Analytics Studio" [ref=e1391] [cursor=pointer]:
+            - /url: /analytics
+          - generic [ref=e1392]: ·
+          - link "Governance Center" [ref=e1393] [cursor=pointer]:
+            - /url: /admin/governance
+          - generic [ref=e1394]: ·
+          - link "Audit Center" [ref=e1395] [cursor=pointer]:
+            - /url: /audit-center
+          - generic [ref=e1396]: ·
+          - link "Recovery Center" [ref=e1397] [cursor=pointer]:
+            - /url: /recovery-center
+          - generic [ref=e1398]:
+            - img [ref=e1399]
+            - generic [ref=e1401]: Executive-only view · M15 audit trail enforced
+        - paragraph [ref=e1402]:
+          - img [ref=e1403]
+          - text: 7-persona gate · 5 actions available · 7 report templates configured
+          - img [ref=e1407]
+  - button "Open ZorEWS Copilot" [ref=e1409] [cursor=pointer]:
+    - img [ref=e1410]
+  - dialog:
+    - banner:
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - paragraph: ZorEWS Copilot
+          - paragraph: Enterprise Risk Intelligence Assistant
+      - generic:
+        - generic: 16 Centers
+        - button:
+          - img
+    - generic:
+      - generic: All systems operational
+      - generic: ·
+      - generic: "Context: unknown"
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+            - generic: ZorEWS Copilot
+          - paragraph: Welcome back, Alice Mwangi 👋
+          - paragraph: Enterprise Risk Intelligence · Live
+        - generic:
+          - generic:
+            - paragraph: Today's Risk Snapshot
+          - generic:
+            - link:
+              - /url: /alerts
+              - paragraph: "5"
+              - paragraph: Critical Alerts
+            - link:
+              - /url: /customers?level=High
+              - paragraph: "22"
+              - paragraph: High Risk Accounts
+            - link:
+              - /url: /investigation-center
+              - paragraph: "41"
+              - paragraph: Active Investigations
+            - link:
+              - /url: /regulatory-compliance-center
+              - paragraph: "3"
+              - paragraph: Compliance Gaps
+            - link:
+              - /url: /admin/security
+              - paragraph: "5"
+              - paragraph: Security Events
+            - link:
+              - /url: /recovery-center
+              - paragraph: "4"
+              - paragraph: Recovery Events
+        - generic:
+          - generic:
+            - paragraph: Top Priorities
+          - generic:
+            - generic:
+              - generic: "1"
+              - paragraph: Review critical fraud cluster in MSME segment
+            - generic:
+              - generic: "2"
+              - paragraph: Approve 2 escalated investigation cases
+            - generic:
+              - generic: "3"
+              - paragraph: RBI monthly AML filing — 8 days remaining
+            - generic:
+              - generic: "4"
+              - paragraph: "NPA early warning: 8 borrowers above threshold"
+            - generic:
+              - generic: "5"
+              - paragraph: "Security anomaly: after-hours admin access detected"
+        - generic:
+          - paragraph: Quick Access
+          - generic:
+            - button:
+              - img
+              - generic: Executive Summary
+              - img
+            - button:
+              - img
+              - generic: Investigation Queue
+              - img
+            - button:
+              - img
+              - generic: Compliance Overview
+              - img
+            - button:
+              - img
+              - generic: Predictive Forecast
+              - img
+            - button:
+              - img
+              - generic: Security Overview
+              - img
+        - paragraph: Ask anything about risk, compliance, or any enterprise center ↓
+    - generic:
+      - paragraph: Suggested Prompts
+      - generic:
+        - button: Executive summary
+        - button: Show pending investigations
+        - button: Compliance gaps today
+        - button: Predictive forecast 90d
+    - generic:
+      - generic:
+        - img
+        - textbox:
+          - /placeholder: Ask anything… search IDs, query risk, get briefings
+      - button [disabled]:
+        - img
+    - generic:
+      - paragraph: ZorEWS Copilot · Enterprise Risk Intelligence
+      - generic:
+        - link:
+          - /url: /ai/workbench
+          - text: AI Workbench
+          - img

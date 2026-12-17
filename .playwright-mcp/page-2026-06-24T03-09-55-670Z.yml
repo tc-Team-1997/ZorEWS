@@ -1,0 +1,1079 @@
+- generic [ref=e122]:
+  - link "Skip to main content" [ref=e123] [cursor=pointer]:
+    - /url: "#main-content"
+  - complementary [ref=e124]:
+    - generic [ref=e125]:
+      - img [ref=e127]
+      - generic [ref=e130]:
+        - paragraph [ref=e131]: ZorEWS
+        - paragraph [ref=e132]: Early Warning System
+    - navigation "Primary" [ref=e133]:
+      - list [ref=e134]:
+        - listitem [ref=e135]:
+          - link "Dashboard" [ref=e136] [cursor=pointer]:
+            - /url: /
+            - img [ref=e137]
+            - generic [ref=e142]: Dashboard
+      - generic [ref=e143]:
+        - generic [ref=e144]:
+          - button "Data Cleaning" [expanded] [ref=e145] [cursor=pointer]:
+            - generic [ref=e146]:
+              - img [ref=e147]
+              - generic [ref=e151]: Data Cleaning
+            - img [ref=e152]
+          - list [ref=e154]:
+            - listitem [ref=e155]:
+              - link "Data ingestion" [ref=e156] [cursor=pointer]:
+                - /url: /admin/ingestion
+                - img [ref=e157]
+                - generic [ref=e161]: Data ingestion
+            - listitem [ref=e162]:
+              - link "Data profiling (AI)" [ref=e163] [cursor=pointer]:
+                - /url: /admin/data-profiling
+                - img [ref=e164]
+                - generic [ref=e176]: Data profiling (AI)
+            - listitem [ref=e177]:
+              - link "Anomaly detection (AI)" [ref=e178] [cursor=pointer]:
+                - /url: /admin/anomalies
+                - img [ref=e179]
+                - generic [ref=e181]: Anomaly detection (AI)
+            - listitem [ref=e182]:
+              - link "Reconciliation" [ref=e183] [cursor=pointer]:
+                - /url: /admin/reconciliation
+                - img [ref=e184]
+                - generic [ref=e188]: Reconciliation
+            - listitem [ref=e189]:
+              - link "DQ score" [ref=e190] [cursor=pointer]:
+                - /url: /admin/dq-score
+                - img [ref=e191]
+                - generic [ref=e194]: DQ score
+            - listitem [ref=e195]:
+              - link "Streaming Latency" [ref=e196] [cursor=pointer]:
+                - /url: /admin/streaming-latency
+                - img [ref=e197]
+                - generic [ref=e200]: Streaming Latency
+            - listitem [ref=e201]:
+              - link "Integration Readiness" [ref=e202] [cursor=pointer]:
+                - /url: /admin/integration-readiness
+                - img [ref=e203]
+                - generic [ref=e205]: Integration Readiness
+        - generic [ref=e206]:
+          - button "Bank — Early Warning" [expanded] [ref=e207] [cursor=pointer]:
+            - generic [ref=e208]:
+              - img [ref=e209]
+              - generic [ref=e212]: Bank — Early Warning
+            - img [ref=e213]
+          - list [ref=e215]:
+            - listitem [ref=e216]:
+              - link "Borrower watch" [ref=e217] [cursor=pointer]:
+                - /url: /borrower-watch
+                - img [ref=e218]
+                - generic [ref=e221]: Borrower watch
+            - listitem [ref=e222]:
+              - link "Account behaviour" [ref=e223] [cursor=pointer]:
+                - /url: /account-behaviour
+                - img [ref=e224]
+                - generic [ref=e226]: Account behaviour
+            - listitem [ref=e227]:
+              - link "Financial ratios" [ref=e228] [cursor=pointer]:
+                - /url: /financial-ratios
+                - img [ref=e229]
+                - generic [ref=e231]: Financial ratios
+            - listitem [ref=e232]:
+              - link "SMA Classification" [ref=e233] [cursor=pointer]:
+                - /url: /banking/sma
+                - img [ref=e234]
+                - generic [ref=e237]: SMA Classification
+            - listitem [ref=e238]:
+              - link "NPA Prediction" [ref=e239] [cursor=pointer]:
+                - /url: /banking/npa-prediction
+                - img [ref=e240]
+                - generic [ref=e252]: NPA Prediction
+            - listitem [ref=e253]:
+              - link "Fraud signals" [ref=e254] [cursor=pointer]:
+                - /url: /fraud-signals
+                - img [ref=e255]
+                - generic [ref=e257]: Fraud signals
+            - listitem [ref=e258]:
+              - link "Sector Watch" [ref=e259] [cursor=pointer]:
+                - /url: /banking/sectors
+                - img [ref=e260]
+                - generic [ref=e262]: Sector Watch
+            - listitem [ref=e263]:
+              - link "Collections Risk" [ref=e264] [cursor=pointer]:
+                - /url: /collections-risk
+                - img [ref=e265]
+                - generic [ref=e271]: Collections Risk
+            - listitem [ref=e272]:
+              - link "Borrower Timeline" [ref=e273] [cursor=pointer]:
+                - /url: /borrower-timeline
+                - img [ref=e274]
+                - generic [ref=e278]: Borrower Timeline
+            - listitem [ref=e279]:
+              - link "Branch & Geography Risk" [ref=e280] [cursor=pointer]:
+                - /url: /branch-heatmap
+                - img [ref=e281]
+                - generic [ref=e283]: Branch & Geography Risk
+            - listitem [ref=e284]:
+              - link "Customers" [ref=e285] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e286]
+                - generic [ref=e291]: Customers
+        - generic [ref=e292]:
+          - button "Insurance — Early Warning" [expanded] [ref=e293] [cursor=pointer]:
+            - generic [ref=e294]:
+              - img [ref=e295]
+              - generic [ref=e298]: Insurance — Early Warning
+            - img [ref=e299]
+          - list [ref=e301]:
+            - listitem [ref=e302]:
+              - link "Policy Lapse Risk" [ref=e303] [cursor=pointer]:
+                - /url: /insurance/policy-lapse
+                - img [ref=e304]
+                - generic [ref=e307]: Policy Lapse Risk
+            - listitem [ref=e308]:
+              - link "Claims Anomaly" [ref=e309] [cursor=pointer]:
+                - /url: /insurance/claims-anomaly
+                - img [ref=e310]
+                - generic [ref=e312]: Claims Anomaly
+            - listitem [ref=e313]:
+              - link "Fraud Detection" [ref=e314] [cursor=pointer]:
+                - /url: /insurance/fraud
+                - img [ref=e315]
+                - generic [ref=e319]: Fraud Detection
+            - listitem [ref=e320]:
+              - link "Solvency Watch" [ref=e321] [cursor=pointer]:
+                - /url: /insurance/solvency
+                - img [ref=e322]
+                - generic [ref=e325]: Solvency Watch
+            - listitem [ref=e326]:
+              - link "Persistency Watch" [ref=e327] [cursor=pointer]:
+                - /url: /insurance/persistency
+                - img [ref=e328]
+                - generic [ref=e330]: Persistency Watch
+            - listitem [ref=e331]:
+              - link "Underwriting Deviation" [ref=e332] [cursor=pointer]:
+                - /url: /insurance/underwriting
+                - img [ref=e333]
+                - generic [ref=e334]: Underwriting Deviation
+            - listitem [ref=e335]:
+              - link "Channel Risk" [ref=e336] [cursor=pointer]:
+                - /url: /insurance/channel-risk
+                - img [ref=e337]
+                - generic [ref=e342]: Channel Risk
+            - listitem [ref=e343]:
+              - link "Claim Investigation" [ref=e344] [cursor=pointer]:
+                - /url: /insurance/claim-investigation
+                - img [ref=e345]
+                - generic [ref=e350]: Claim Investigation
+            - listitem [ref=e351]:
+              - link "Policy Timeline" [ref=e352] [cursor=pointer]:
+                - /url: /insurance/policy-timeline
+                - img [ref=e353]
+                - generic [ref=e357]: Policy Timeline
+            - listitem [ref=e358]:
+              - link "Insurance Heatmaps" [ref=e359] [cursor=pointer]:
+                - /url: /insurance/heatmaps
+                - img [ref=e360]
+                - generic [ref=e362]: Insurance Heatmaps
+        - generic [ref=e363]:
+          - button "Action Center" [expanded] [ref=e364] [cursor=pointer]:
+            - generic [ref=e365]:
+              - img [ref=e366]
+              - generic [ref=e369]: Action Center
+            - img [ref=e370]
+          - list [ref=e372]:
+            - listitem [ref=e373]:
+              - link "Role Dashboard" [ref=e374] [cursor=pointer]:
+                - /url: /dashboards/role-based
+                - img [ref=e375]
+                - generic [ref=e380]: Role Dashboard
+            - listitem [ref=e381]:
+              - link "Dashboard Builder" [ref=e382] [cursor=pointer]:
+                - /url: /dashboards/builder
+                - img [ref=e383]
+                - generic [ref=e388]: Dashboard Builder
+            - listitem [ref=e389]:
+              - link "Executive Cockpit" [ref=e390] [cursor=pointer]:
+                - /url: /executive-cockpit
+                - img [ref=e391]
+                - generic [ref=e393]: Executive Cockpit
+            - listitem [ref=e394]:
+              - link "Predictive Risk Center" [ref=e395] [cursor=pointer]:
+                - /url: /predictive-risk-center
+                - img [ref=e396]
+                - generic [ref=e403]: Predictive Risk Center
+            - listitem [ref=e404]:
+              - link "Investigation Center" [ref=e405] [cursor=pointer]:
+                - /url: /investigation-center
+                - img [ref=e406]
+                - generic [ref=e409]: Investigation Center
+            - listitem [ref=e410]:
+              - link "Regulatory Compliance Center" [ref=e411] [cursor=pointer]:
+                - /url: /regulatory-compliance-center
+                - img [ref=e412]
+                - generic [ref=e418]: Regulatory Compliance Center
+            - listitem [ref=e419]:
+              - link "Data Fabric Center" [ref=e420] [cursor=pointer]:
+                - /url: /data-fabric-center
+                - img [ref=e421]
+                - generic [ref=e427]: Data Fabric Center
+            - listitem [ref=e428]:
+              - link "Enterprise Demo Foundation" [ref=e429] [cursor=pointer]:
+                - /url: /enterprise-demo-center
+                - img [ref=e430]
+                - generic [ref=e432]: Enterprise Demo Foundation
+            - listitem [ref=e433]:
+              - link "Demo Readiness & UAT" [ref=e434] [cursor=pointer]:
+                - /url: /demo-readiness-center
+                - img [ref=e435]
+                - generic [ref=e439]: Demo Readiness & UAT
+            - listitem [ref=e440]:
+              - link "Digital Twin Simulation" [ref=e441] [cursor=pointer]:
+                - /url: /digital-twin-center
+                - img [ref=e442]
+                - generic [ref=e445]: Digital Twin Simulation
+            - listitem [ref=e446]:
+              - link "Autonomous Risk Center" [ref=e447] [cursor=pointer]:
+                - /url: /autonomous-risk-center
+                - img [ref=e448]
+                - generic [ref=e451]: Autonomous Risk Center
+            - listitem [ref=e452]:
+              - link "AI Decisioning Center" [ref=e453] [cursor=pointer]:
+                - /url: /ai-decisioning-center
+                - img [ref=e454]
+                - generic [ref=e466]: AI Decisioning Center
+            - listitem [ref=e467]:
+              - link "Integration Marketplace" [ref=e468] [cursor=pointer]:
+                - /url: /integration-marketplace
+                - img [ref=e469]
+                - generic [ref=e471]: Integration Marketplace
+            - listitem [ref=e472]:
+              - link "Board Reporting Center" [ref=e473] [cursor=pointer]:
+                - /url: /board-reporting-center
+                - img [ref=e474]
+                - generic [ref=e477]: Board Reporting Center
+            - listitem [ref=e478]:
+              - link "Event Streaming Center" [ref=e479] [cursor=pointer]:
+                - /url: /event-streaming-center
+                - img [ref=e480]
+                - generic [ref=e482]: Event Streaming Center
+            - listitem [ref=e483]:
+              - link "Operations Center" [ref=e484] [cursor=pointer]:
+                - /url: /operations-center
+                - img [ref=e485]
+                - generic [ref=e496]: Operations Center
+            - listitem [ref=e497]:
+              - link "Risk Intelligence Hub" [ref=e498] [cursor=pointer]:
+                - /url: /risk-intelligence
+                - img [ref=e499]
+                - generic [ref=e509]: Risk Intelligence Hub
+            - listitem [ref=e510]:
+              - link "Alerts" [ref=e511] [cursor=pointer]:
+                - /url: /alerts
+                - img [ref=e512]
+                - generic [ref=e515]: Alerts
+            - listitem [ref=e516]:
+              - link "Case Management" [ref=e517] [cursor=pointer]:
+                - /url: /cms/cases
+                - img [ref=e518]
+                - generic [ref=e521]: Case Management
+            - listitem [ref=e522]:
+              - link "Case Workflow" [ref=e523] [cursor=pointer]:
+                - /url: /cms/workflow
+                - img [ref=e524]
+                - generic [ref=e528]: Case Workflow
+            - listitem [ref=e529]:
+              - link "Reports" [ref=e530] [cursor=pointer]:
+                - /url: /reports
+                - img [ref=e531]
+                - generic [ref=e534]: Reports
+            - listitem [ref=e535]:
+              - link "Report Builder" [ref=e536] [cursor=pointer]:
+                - /url: /reports/builder
+                - img [ref=e537]
+                - generic [ref=e540]: Report Builder
+            - listitem [ref=e541]:
+              - link "Export History" [ref=e542] [cursor=pointer]:
+                - /url: /admin/exports
+                - img [ref=e543]
+                - generic [ref=e547]: Export History
+            - listitem [ref=e548]:
+              - link "Analytics" [ref=e549] [cursor=pointer]:
+                - /url: /analytics
+                - img [ref=e550]
+                - generic [ref=e553]: Analytics
+            - listitem [ref=e554]:
+              - link "Scenario" [ref=e555] [cursor=pointer]:
+                - /url: /scenario
+                - img [ref=e556]
+                - generic [ref=e558]: Scenario
+            - listitem [ref=e559]:
+              - link "Case scenarios" [ref=e560] [cursor=pointer]:
+                - /url: /admin/case-scenarios
+                - img [ref=e561]
+                - generic [ref=e563]: Case scenarios
+            - listitem [ref=e564]:
+              - link "Notification dispatches" [ref=e565] [cursor=pointer]:
+                - /url: /admin/notification-dispatches
+                - img [ref=e566]
+                - generic [ref=e569]: Notification dispatches
+        - generic [ref=e570]:
+          - button "AI Workbench" [expanded] [ref=e571] [cursor=pointer]:
+            - generic [ref=e572]:
+              - img [ref=e573]
+              - generic [ref=e576]: AI Workbench
+            - img [ref=e577]
+          - list [ref=e579]:
+            - listitem [ref=e580]:
+              - link "AI Workbench" [ref=e581] [cursor=pointer]:
+                - /url: /ai/workbench
+                - img [ref=e582]
+                - generic [ref=e585]: AI Workbench
+            - listitem [ref=e586]:
+              - link "Explainability" [ref=e587] [cursor=pointer]:
+                - /url: /ai/workbench/explainability
+                - img [ref=e588]
+                - generic [ref=e592]: Explainability
+            - listitem [ref=e593]:
+              - link "Model Registry" [ref=e594] [cursor=pointer]:
+                - /url: /ai/registry
+                - img [ref=e595]
+                - generic [ref=e605]: Model Registry
+            - listitem [ref=e606]:
+              - link "Experiment Tracking" [ref=e607] [cursor=pointer]:
+                - /url: /ai/experiments
+                - img [ref=e608]
+                - generic [ref=e610]: Experiment Tracking
+            - listitem [ref=e611]:
+              - link "Drift Detection" [ref=e612] [cursor=pointer]:
+                - /url: /ai/drift
+                - img [ref=e613]
+                - generic [ref=e615]: Drift Detection
+            - listitem [ref=e616]:
+              - link "AI Insights" [ref=e617] [cursor=pointer]:
+                - /url: /ai/insights
+                - img [ref=e618]
+                - generic [ref=e630]: AI Insights
+            - listitem [ref=e631]:
+              - link "Feature Store" [ref=e632] [cursor=pointer]:
+                - /url: /admin/feature-store
+                - img [ref=e633]
+                - generic [ref=e637]: Feature Store
+            - listitem [ref=e638]:
+              - link "AI Governance Center" [ref=e639] [cursor=pointer]:
+                - /url: /ai/governance
+                - img [ref=e640]
+                - generic [ref=e643]: AI Governance Center
+        - generic [ref=e644]:
+          - button "Configuration" [expanded] [ref=e645] [cursor=pointer]:
+            - generic [ref=e646]:
+              - img [ref=e647]
+              - generic [ref=e658]: Configuration
+            - img [ref=e659]
+          - list [ref=e661]:
+            - listitem [ref=e662]:
+              - link "Master Setup" [ref=e663] [cursor=pointer]:
+                - /url: /admin/master-setup
+                - img [ref=e664]
+                - generic [ref=e666]: Master Setup
+            - listitem [ref=e667]:
+              - link "Governance Center" [ref=e668] [cursor=pointer]:
+                - /url: /admin/governance
+                - img [ref=e669]
+                - generic [ref=e672]: Governance Center
+            - listitem [ref=e673]:
+              - link "Risk Score Config" [ref=e674] [cursor=pointer]:
+                - /url: /admin/risk-score-config
+                - img [ref=e675]
+                - generic [ref=e679]: Risk Score Config
+            - listitem [ref=e680]:
+              - link "Alert Classification" [ref=e681] [cursor=pointer]:
+                - /url: /admin/alert-classification
+                - img [ref=e682]
+                - generic [ref=e684]: Alert Classification
+            - listitem [ref=e685]:
+              - link "Case Management Setup" [ref=e686] [cursor=pointer]:
+                - /url: /admin/case-types
+                - img [ref=e687]
+                - generic [ref=e690]: Case Management Setup
+            - listitem [ref=e691]:
+              - link "Job & Scheduler" [ref=e692] [cursor=pointer]:
+                - /url: /admin/job-scheduler
+                - img [ref=e693]
+                - generic [ref=e696]: Job & Scheduler
+            - listitem [ref=e697]:
+              - link "Access Control" [ref=e698] [cursor=pointer]:
+                - /url: /admin/access-control
+                - img [ref=e699]
+                - generic [ref=e703]: Access Control
+            - listitem [ref=e704]:
+              - link "Rule Center" [ref=e705] [cursor=pointer]:
+                - /url: /rule-center
+                - img [ref=e706]
+                - generic [ref=e717]: Rule Center
+            - listitem [ref=e718]:
+              - link "Thresholds & Limits" [ref=e719] [cursor=pointer]:
+                - /url: /admin/thresholds-limits
+                - img [ref=e720]
+                - generic [ref=e723]: Thresholds & Limits
+            - listitem [ref=e724]:
+              - link "Workflows" [ref=e725] [cursor=pointer]:
+                - /url: /admin/workflows
+                - img [ref=e726]
+                - generic [ref=e730]: Workflows
+            - listitem [ref=e731]:
+              - link "Integrations" [ref=e732] [cursor=pointer]:
+                - /url: /admin/integrations
+                - img [ref=e733]
+                - generic [ref=e735]: Integrations
+            - listitem [ref=e736]:
+              - link "Webhooks" [ref=e737] [cursor=pointer]:
+                - /url: /admin/webhooks
+                - img [ref=e738]
+                - generic [ref=e742]: Webhooks
+        - generic [ref=e743]:
+          - button "Admin" [expanded] [ref=e744] [cursor=pointer]:
+            - generic [ref=e745]:
+              - img [ref=e746]
+              - generic [ref=e749]: Admin
+            - img [ref=e750]
+          - list [ref=e752]:
+            - listitem [ref=e753]:
+              - link "Users" [ref=e754] [cursor=pointer]:
+                - /url: /admin/users
+                - img [ref=e755]
+                - generic [ref=e759]: Users
+            - listitem [ref=e760]:
+              - link "Security Activity Center" [ref=e761] [cursor=pointer]:
+                - /url: /admin/security
+                - img [ref=e762]
+                - generic [ref=e765]: Security Activity Center
+            - listitem [ref=e766]:
+              - link "IAM Center" [ref=e767] [cursor=pointer]:
+                - /url: /admin/iam
+                - img [ref=e768]
+                - generic [ref=e780]: IAM Center
+            - listitem [ref=e781]:
+              - link "Audit Center" [ref=e782] [cursor=pointer]:
+                - /url: /audit-center
+                - img [ref=e783]
+                - generic [ref=e785]: Audit Center
+            - listitem [ref=e786]:
+              - link "Testing Hub" [ref=e787] [cursor=pointer]:
+                - /url: /admin/testing-hub
+                - img [ref=e788]
+                - generic [ref=e790]: Testing Hub
+            - listitem [ref=e791]:
+              - link "Glossary" [ref=e792] [cursor=pointer]:
+                - /url: /glossary
+                - img [ref=e793]
+                - generic [ref=e795]: Glossary
+            - listitem [ref=e796]:
+              - link "Tenants" [ref=e797] [cursor=pointer]:
+                - /url: /admin/tenants
+                - img [ref=e798]
+                - generic [ref=e802]: Tenants
+            - listitem [ref=e803]:
+              - link "Service clients" [ref=e804] [cursor=pointer]:
+                - /url: /admin/service-clients
+                - img [ref=e805]
+                - generic [ref=e809]: Service clients
+            - listitem [ref=e810]:
+              - link "User access override" [ref=e811] [cursor=pointer]:
+                - /url: /admin/user-access-override
+                - img [ref=e812]
+                - generic [ref=e815]: User access override
+            - listitem [ref=e816]:
+              - link "Escalation worker" [ref=e817] [cursor=pointer]:
+                - /url: /admin/escalation-worker
+                - img [ref=e818]
+                - generic [ref=e821]: Escalation worker
+            - listitem [ref=e822]:
+              - link "Recovery Center" [ref=e823] [cursor=pointer]:
+                - /url: /recovery-center
+                - img [ref=e824]
+                - generic [ref=e827]: Recovery Center
+  - generic [ref=e828]:
+    - banner [ref=e829]:
+      - button "Open command palette" [ref=e831] [cursor=pointer]:
+        - img [ref=e832]
+        - generic [ref=e835]: Search…
+        - generic [ref=e836]: ⌘K
+      - generic [ref=e837]:
+        - generic [ref=e838]:
+          - radiogroup "Vertical mode" [ref=e839]:
+            - radio "BANK" [checked] [ref=e840] [cursor=pointer]:
+              - img [ref=e841]
+              - text: BANK
+            - radio "INSURANCE" [ref=e844] [cursor=pointer]:
+              - img [ref=e845]
+              - text: INSURANCE
+          - generic [ref=e848]:
+            - img [ref=e849]
+            - generic [ref=e852]: Language
+            - combobox "Language" [ref=e853]:
+              - option "English" [selected]
+              - option "हिन्दी"
+              - option "རྫོང་ཁ"
+              - option "नेपाली"
+        - button "Notifications (0 unread, 0 active scenarios)" [ref=e855] [cursor=pointer]:
+          - img [ref=e856]
+        - button "AA Alice Mwangi admin" [ref=e862] [cursor=pointer]:
+          - generic [ref=e863]: AA
+          - generic [ref=e864]:
+            - paragraph [ref=e865]: Alice Mwangi
+            - paragraph [ref=e866]: admin
+          - img [ref=e867]
+    - main [ref=e869]:
+      - generic [ref=e870]:
+        - generic [ref=e871]:
+          - generic [ref=e874]:
+            - heading "Alerts" [level=1] [ref=e875]
+            - paragraph [ref=e876]: 14 customer-deduplicated alerts in queue
+          - button "Export" [ref=e878] [cursor=pointer]:
+            - img [ref=e879]
+            - text: Export
+        - generic [ref=e883]:
+          - generic [ref=e884]: Severity
+          - button "All" [pressed] [ref=e885] [cursor=pointer]
+          - button "critical" [ref=e886] [cursor=pointer]
+          - button "high" [ref=e887] [cursor=pointer]
+          - button "medium" [ref=e888] [cursor=pointer]
+          - button "low" [ref=e889] [cursor=pointer]
+          - generic [ref=e891]: Assignee
+          - button "Any" [pressed] [ref=e892] [cursor=pointer]
+          - button "Unassigned" [ref=e893] [cursor=pointer]
+          - button "risk" [ref=e894] [cursor=pointer]
+          - button "field" [ref=e895] [cursor=pointer]
+          - generic [ref=e897]:
+            - generic [ref=e898]: Domain
+            - button "All" [pressed] [ref=e899] [cursor=pointer]
+            - button "Banking" [ref=e900] [cursor=pointer]
+            - button "Insurance" [ref=e901] [cursor=pointer]
+          - generic [ref=e903]:
+            - generic [ref=e904]: Status
+            - button "all" [pressed] [ref=e905] [cursor=pointer]
+            - button "open" [ref=e906] [cursor=pointer]
+            - button "acknowledged" [ref=e907] [cursor=pointer]
+          - generic [ref=e909]:
+            - text: Sort by
+            - combobox "Sort by" [ref=e910]:
+              - option "Criticality" [selected]
+              - option "Severity"
+              - option "Age"
+          - generic [ref=e911] [cursor=pointer]:
+            - checkbox "Dedup by customer" [checked] [ref=e912]
+            - text: Dedup by customer
+        - button "Select all" [ref=e914] [cursor=pointer]
+        - table [ref=e917]:
+          - rowgroup [ref=e918]:
+            - row "Score Severity Customer Rule Indicators Age SLA Assignee" [ref=e919]:
+              - columnheader [ref=e920]
+              - columnheader "Score" [ref=e921]
+              - columnheader "Severity" [ref=e922]
+              - columnheader "Customer" [ref=e923]
+              - columnheader "Rule" [ref=e924]
+              - columnheader "Indicators" [ref=e925]
+              - columnheader "Age" [ref=e926]
+              - columnheader "SLA" [ref=e927]
+              - columnheader "Assignee" [ref=e928]
+          - rowgroup [ref=e929]:
+            - row "Select alert d397b1b5-6bd9-5f6e-bfb6-c5ae71a6b9bc 12.68 conf 92% critical Olivia Cherop +1 c-115 RULE-030 RULE-030 IND_BEH_03 IND_CRD_01 IND_FIN_02 47d Breached 999% of 2h unassigned" [ref=e930] [cursor=pointer]:
+              - cell "Select alert d397b1b5-6bd9-5f6e-bfb6-c5ae71a6b9bc" [ref=e931]:
+                - checkbox "Select alert d397b1b5-6bd9-5f6e-bfb6-c5ae71a6b9bc" [ref=e932]
+              - cell "12.68 conf 92%" [ref=e933]:
+                - generic [ref=e934]:
+                  - generic [ref=e935]: "12.68"
+                  - generic [ref=e936]: conf 92%
+              - cell "critical" [ref=e937]:
+                - generic [ref=e938]: critical
+              - cell "Olivia Cherop +1 c-115" [ref=e939]:
+                - generic [ref=e940]:
+                  - generic [ref=e941]:
+                    - paragraph [ref=e942]: Olivia Cherop
+                    - generic [ref=e944]:
+                      - img [ref=e945]
+                      - text: "+1"
+                  - paragraph [ref=e948]: c-115
+              - cell "RULE-030 RULE-030" [ref=e949]:
+                - generic [ref=e950]:
+                  - paragraph [ref=e951]: RULE-030
+                  - paragraph [ref=e952]: RULE-030
+              - cell "IND_BEH_03 IND_CRD_01 IND_FIN_02" [ref=e953]:
+                - generic [ref=e954]:
+                  - generic [ref=e955]: IND_BEH_03
+                  - generic [ref=e956]: IND_CRD_01
+                  - generic [ref=e957]: IND_FIN_02
+              - cell "47d" [ref=e958]
+              - cell "Breached 999% of 2h" [ref=e959]:
+                - generic [ref=e960]:
+                  - generic [ref=e961]: Breached
+                  - generic [ref=e962]: 999% of 2h
+              - cell "unassigned" [ref=e963]
+            - row "Select alert a-1006 12.24 conf 92% critical Faisal Hussein +1 c-106 Multi-bureau delinquency confirmed r-25 IND_CRD_02 IND_FIN_05 47d Breached 999% of 2h unassigned" [ref=e964] [cursor=pointer]:
+              - cell "Select alert a-1006" [ref=e965]:
+                - checkbox "Select alert a-1006" [ref=e966]
+              - cell "12.24 conf 92%" [ref=e967]:
+                - generic [ref=e968]:
+                  - generic [ref=e969]: "12.24"
+                  - generic [ref=e970]: conf 92%
+              - cell "critical" [ref=e971]:
+                - generic [ref=e972]: critical
+              - cell "Faisal Hussein +1 c-106" [ref=e973]:
+                - generic [ref=e974]:
+                  - generic [ref=e975]:
+                    - paragraph [ref=e976]: Faisal Hussein
+                    - generic [ref=e978]:
+                      - img [ref=e979]
+                      - text: "+1"
+                  - paragraph [ref=e982]: c-106
+              - cell "Multi-bureau delinquency confirmed r-25" [ref=e983]:
+                - generic [ref=e984]:
+                  - paragraph [ref=e985]: Multi-bureau delinquency confirmed
+                  - paragraph [ref=e986]: r-25
+              - cell "IND_CRD_02 IND_FIN_05" [ref=e987]:
+                - generic [ref=e988]:
+                  - generic [ref=e989]: IND_CRD_02
+                  - generic [ref=e990]: IND_FIN_05
+              - cell "47d" [ref=e991]
+              - cell "Breached 999% of 2h" [ref=e992]:
+                - generic [ref=e993]:
+                  - generic [ref=e994]: Breached
+                  - generic [ref=e995]: 999% of 2h
+              - cell "unassigned" [ref=e996]
+            - row "Select alert a-1001 11.56 conf 92% critical Achieng Otieno c-101 Salary inflow stopped 60d r-22 IND_BEH_03 IND_TXN_07 47d Breached 999% of 2h unassigned" [ref=e997] [cursor=pointer]:
+              - cell "Select alert a-1001" [ref=e998]:
+                - checkbox "Select alert a-1001" [ref=e999]
+              - cell "11.56 conf 92%" [ref=e1000]:
+                - generic [ref=e1001]:
+                  - generic [ref=e1002]: "11.56"
+                  - generic [ref=e1003]: conf 92%
+              - cell "critical" [ref=e1004]:
+                - generic [ref=e1005]: critical
+              - cell "Achieng Otieno c-101" [ref=e1006]:
+                - generic [ref=e1007]:
+                  - paragraph [ref=e1009]: Achieng Otieno
+                  - paragraph [ref=e1010]: c-101
+              - cell "Salary inflow stopped 60d r-22" [ref=e1011]:
+                - generic [ref=e1012]:
+                  - paragraph [ref=e1013]: Salary inflow stopped 60d
+                  - paragraph [ref=e1014]: r-22
+              - cell "IND_BEH_03 IND_TXN_07" [ref=e1015]:
+                - generic [ref=e1016]:
+                  - generic [ref=e1017]: IND_BEH_03
+                  - generic [ref=e1018]: IND_TXN_07
+              - cell "47d" [ref=e1019]
+              - cell "Breached 999% of 2h" [ref=e1020]:
+                - generic [ref=e1021]:
+                  - generic [ref=e1022]: Breached
+                  - generic [ref=e1023]: 999% of 2h
+              - cell "unassigned" [ref=e1024]
+            - row "Select alert a-1015 10.81 conf 92% critical Linus Owino c-112 DPD ≥ 30 + utilisation > 95% r-09 IND_FIN_02 IND_CRD_01 47d Breached 999% of 2h unassigned" [ref=e1025] [cursor=pointer]:
+              - cell "Select alert a-1015" [ref=e1026]:
+                - checkbox "Select alert a-1015" [ref=e1027]
+              - cell "10.81 conf 92%" [ref=e1028]:
+                - generic [ref=e1029]:
+                  - generic [ref=e1030]: "10.81"
+                  - generic [ref=e1031]: conf 92%
+              - cell "critical" [ref=e1032]:
+                - generic [ref=e1033]: critical
+              - cell "Linus Owino c-112" [ref=e1034]:
+                - generic [ref=e1035]:
+                  - paragraph [ref=e1037]: Linus Owino
+                  - paragraph [ref=e1038]: c-112
+              - cell "DPD ≥ 30 + utilisation > 95% r-09" [ref=e1039]:
+                - generic [ref=e1040]:
+                  - paragraph [ref=e1041]: DPD ≥ 30 + utilisation > 95%
+                  - paragraph [ref=e1042]: r-09
+              - cell "IND_FIN_02 IND_CRD_01" [ref=e1043]:
+                - generic [ref=e1044]:
+                  - generic [ref=e1045]: IND_FIN_02
+                  - generic [ref=e1046]: IND_CRD_01
+              - cell "47d" [ref=e1047]
+              - cell "Breached 999% of 2h" [ref=e1048]:
+                - generic [ref=e1049]:
+                  - generic [ref=e1050]: Breached
+                  - generic [ref=e1051]: 999% of 2h
+              - cell "unassigned" [ref=e1052]
+            - row "Select alert a-1011 7.55 conf 82% high Tabitha Njoroge c-120 DPD ≥ 30 + utilisation > 95% r-09 IND_FIN_02 IND_CRD_01 48d Breached 999% of 8h unassigned" [ref=e1053] [cursor=pointer]:
+              - cell "Select alert a-1011" [ref=e1054]:
+                - checkbox "Select alert a-1011" [ref=e1055]
+              - cell "7.55 conf 82%" [ref=e1056]:
+                - generic [ref=e1057]:
+                  - generic [ref=e1058]: "7.55"
+                  - generic [ref=e1059]: conf 82%
+              - cell "high" [ref=e1060]:
+                - generic [ref=e1061]: high
+              - cell "Tabitha Njoroge c-120" [ref=e1062]:
+                - generic [ref=e1063]:
+                  - paragraph [ref=e1065]: Tabitha Njoroge
+                  - paragraph [ref=e1066]: c-120
+              - cell "DPD ≥ 30 + utilisation > 95% r-09" [ref=e1067]:
+                - generic [ref=e1068]:
+                  - paragraph [ref=e1069]: DPD ≥ 30 + utilisation > 95%
+                  - paragraph [ref=e1070]: r-09
+              - cell "IND_FIN_02 IND_CRD_01" [ref=e1071]:
+                - generic [ref=e1072]:
+                  - generic [ref=e1073]: IND_FIN_02
+                  - generic [ref=e1074]: IND_CRD_01
+              - cell "48d" [ref=e1075]
+              - cell "Breached 999% of 8h" [ref=e1076]:
+                - generic [ref=e1077]:
+                  - generic [ref=e1078]: Breached
+                  - generic [ref=e1079]: 999% of 8h
+              - cell "unassigned" [ref=e1080]
+            - row "Select alert a-1005 7.18 conf 82% high Esther Njeri c-105 Sudden cash withdrawal pattern r-18 IND_TXN_03 IND_BEH_06 47d Breached 999% of 8h unassigned" [ref=e1081] [cursor=pointer]:
+              - cell "Select alert a-1005" [ref=e1082]:
+                - checkbox "Select alert a-1005" [ref=e1083]
+              - cell "7.18 conf 82%" [ref=e1084]:
+                - generic [ref=e1085]:
+                  - generic [ref=e1086]: "7.18"
+                  - generic [ref=e1087]: conf 82%
+              - cell "high" [ref=e1088]:
+                - generic [ref=e1089]: high
+              - cell "Esther Njeri c-105" [ref=e1090]:
+                - generic [ref=e1091]:
+                  - paragraph [ref=e1093]: Esther Njeri
+                  - paragraph [ref=e1094]: c-105
+              - cell "Sudden cash withdrawal pattern r-18" [ref=e1095]:
+                - generic [ref=e1096]:
+                  - paragraph [ref=e1097]: Sudden cash withdrawal pattern
+                  - paragraph [ref=e1098]: r-18
+              - cell "IND_TXN_03 IND_BEH_06" [ref=e1099]:
+                - generic [ref=e1100]:
+                  - generic [ref=e1101]: IND_TXN_03
+                  - generic [ref=e1102]: IND_BEH_06
+              - cell "47d" [ref=e1103]
+              - cell "Breached 999% of 8h" [ref=e1104]:
+                - generic [ref=e1105]:
+                  - generic [ref=e1106]: Breached
+                  - generic [ref=e1107]: 999% of 8h
+              - cell "unassigned" [ref=e1108]
+            - row "Select alert f237f584-24cf-53f6-9fc5-45184cb131df 7.10 conf 82% high Ruth Akinyi +1 c-118 RULE-031 RULE-031 IND_TXN_11 47d Breached 999% of 8h unassigned" [ref=e1109] [cursor=pointer]:
+              - cell "Select alert f237f584-24cf-53f6-9fc5-45184cb131df" [ref=e1110]:
+                - checkbox "Select alert f237f584-24cf-53f6-9fc5-45184cb131df" [ref=e1111]
+              - cell "7.10 conf 82%" [ref=e1112]:
+                - generic [ref=e1113]:
+                  - generic [ref=e1114]: "7.10"
+                  - generic [ref=e1115]: conf 82%
+              - cell "high" [ref=e1116]:
+                - generic [ref=e1117]: high
+              - cell "Ruth Akinyi +1 c-118" [ref=e1118]:
+                - generic [ref=e1119]:
+                  - generic [ref=e1120]:
+                    - paragraph [ref=e1121]: Ruth Akinyi
+                    - generic [ref=e1123]:
+                      - img [ref=e1124]
+                      - text: "+1"
+                  - paragraph [ref=e1127]: c-118
+              - cell "RULE-031 RULE-031" [ref=e1128]:
+                - generic [ref=e1129]:
+                  - paragraph [ref=e1130]: RULE-031
+                  - paragraph [ref=e1131]: RULE-031
+              - cell "IND_TXN_11" [ref=e1132]:
+                - generic [ref=e1134]: IND_TXN_11
+              - cell "47d" [ref=e1135]
+              - cell "Breached 999% of 8h" [ref=e1136]:
+                - generic [ref=e1137]:
+                  - generic [ref=e1138]: Breached
+                  - generic [ref=e1139]: 999% of 8h
+              - cell "unassigned" [ref=e1140]
+            - row "Select alert a-1014 6.98 conf 82% high Irene Mutua c-109 Salary inflow stopped 60d r-22 IND_BEH_03 47d Breached 999% of 8h unassigned" [ref=e1141] [cursor=pointer]:
+              - cell "Select alert a-1014" [ref=e1142]:
+                - checkbox "Select alert a-1014" [ref=e1143]
+              - cell "6.98 conf 82%" [ref=e1144]:
+                - generic [ref=e1145]:
+                  - generic [ref=e1146]: "6.98"
+                  - generic [ref=e1147]: conf 82%
+              - cell "high" [ref=e1148]:
+                - generic [ref=e1149]: high
+              - cell "Irene Mutua c-109" [ref=e1150]:
+                - generic [ref=e1151]:
+                  - paragraph [ref=e1153]: Irene Mutua
+                  - paragraph [ref=e1154]: c-109
+              - cell "Salary inflow stopped 60d r-22" [ref=e1155]:
+                - generic [ref=e1156]:
+                  - paragraph [ref=e1157]: Salary inflow stopped 60d
+                  - paragraph [ref=e1158]: r-22
+              - cell "IND_BEH_03" [ref=e1159]:
+                - generic [ref=e1161]: IND_BEH_03
+              - cell "47d" [ref=e1162]
+              - cell "Breached 999% of 8h" [ref=e1163]:
+                - generic [ref=e1164]:
+                  - generic [ref=e1165]: Breached
+                  - generic [ref=e1166]: 999% of 8h
+              - cell "unassigned" [ref=e1167]
+            - row "Select alert a-1002 6.39 conf 82% high Brian Kamau c-102 DPD ≥ 30 + utilisation > 95% r-09 IND_FIN_02 IND_CRD_01 47d Breached 999% of 8h unassigned" [ref=e1168] [cursor=pointer]:
+              - cell "Select alert a-1002" [ref=e1169]:
+                - checkbox "Select alert a-1002" [ref=e1170]
+              - cell "6.39 conf 82%" [ref=e1171]:
+                - generic [ref=e1172]:
+                  - generic [ref=e1173]: "6.39"
+                  - generic [ref=e1174]: conf 82%
+              - cell "high" [ref=e1175]:
+                - generic [ref=e1176]: high
+              - cell "Brian Kamau c-102" [ref=e1177]:
+                - generic [ref=e1178]:
+                  - paragraph [ref=e1180]: Brian Kamau
+                  - paragraph [ref=e1181]: c-102
+              - cell "DPD ≥ 30 + utilisation > 95% r-09" [ref=e1182]:
+                - generic [ref=e1183]:
+                  - paragraph [ref=e1184]: DPD ≥ 30 + utilisation > 95%
+                  - paragraph [ref=e1185]: r-09
+              - cell "IND_FIN_02 IND_CRD_01" [ref=e1186]:
+                - generic [ref=e1187]:
+                  - generic [ref=e1188]: IND_FIN_02
+                  - generic [ref=e1189]: IND_CRD_01
+              - cell "47d" [ref=e1190]
+              - cell "Breached 999% of 8h" [ref=e1191]:
+                - generic [ref=e1192]:
+                  - generic [ref=e1193]: Breached
+                  - generic [ref=e1194]: 999% of 8h
+              - cell "unassigned" [ref=e1195]
+            - row "Select alert a-1012 3.62 conf 65% medium Peter Maina c-116 Account dormancy with active loan r-33 IND_BEH_01 IND_FIN_05 48d Breached 999% of 24h unassigned" [ref=e1196] [cursor=pointer]:
+              - cell "Select alert a-1012" [ref=e1197]:
+                - checkbox "Select alert a-1012" [ref=e1198]
+              - cell "3.62 conf 65%" [ref=e1199]:
+                - generic [ref=e1200]:
+                  - generic [ref=e1201]: "3.62"
+                  - generic [ref=e1202]: conf 65%
+              - cell "medium" [ref=e1203]:
+                - generic [ref=e1204]: medium
+              - cell "Peter Maina c-116" [ref=e1205]:
+                - generic [ref=e1206]:
+                  - paragraph [ref=e1208]: Peter Maina
+                  - paragraph [ref=e1209]: c-116
+              - cell "Account dormancy with active loan r-33" [ref=e1210]:
+                - generic [ref=e1211]:
+                  - paragraph [ref=e1212]: Account dormancy with active loan
+                  - paragraph [ref=e1213]: r-33
+              - cell "IND_BEH_01 IND_FIN_05" [ref=e1214]:
+                - generic [ref=e1215]:
+                  - generic [ref=e1216]: IND_BEH_01
+                  - generic [ref=e1217]: IND_FIN_05
+              - cell "48d" [ref=e1218]
+              - cell "Breached 999% of 24h" [ref=e1219]:
+                - generic [ref=e1220]:
+                  - generic [ref=e1221]: Breached
+                  - generic [ref=e1222]: 999% of 24h
+              - cell "unassigned" [ref=e1223]
+            - row "Select alert a-1007 3.26 conf 65% medium Grace Atieno c-107 Net flow drop 30d > 40% r-15 IND_FIN_07 48d Breached 999% of 24h unassigned" [ref=e1224] [cursor=pointer]:
+              - cell "Select alert a-1007" [ref=e1225]:
+                - checkbox "Select alert a-1007" [ref=e1226]
+              - cell "3.26 conf 65%" [ref=e1227]:
+                - generic [ref=e1228]:
+                  - generic [ref=e1229]: "3.26"
+                  - generic [ref=e1230]: conf 65%
+              - cell "medium" [ref=e1231]:
+                - generic [ref=e1232]: medium
+              - cell "Grace Atieno c-107" [ref=e1233]:
+                - generic [ref=e1234]:
+                  - paragraph [ref=e1236]: Grace Atieno
+                  - paragraph [ref=e1237]: c-107
+              - cell "Net flow drop 30d > 40% r-15" [ref=e1238]:
+                - generic [ref=e1239]:
+                  - paragraph [ref=e1240]: Net flow drop 30d > 40%
+                  - paragraph [ref=e1241]: r-15
+              - cell "IND_FIN_07" [ref=e1242]:
+                - generic [ref=e1244]: IND_FIN_07
+              - cell "48d" [ref=e1245]
+              - cell "Breached 999% of 24h" [ref=e1246]:
+                - generic [ref=e1247]:
+                  - generic [ref=e1248]: Breached
+                  - generic [ref=e1249]: 999% of 24h
+              - cell "unassigned" [ref=e1250]
+            - row "Select alert a-1003 2.94 conf 65% medium Cynthia Mwangi c-103 Cheque return 2× in 30d r-14 IND_TXN_11 48d Breached 999% of 24h unassigned" [ref=e1251] [cursor=pointer]:
+              - cell "Select alert a-1003" [ref=e1252]:
+                - checkbox "Select alert a-1003" [ref=e1253]
+              - cell "2.94 conf 65%" [ref=e1254]:
+                - generic [ref=e1255]:
+                  - generic [ref=e1256]: "2.94"
+                  - generic [ref=e1257]: conf 65%
+              - cell "medium" [ref=e1258]:
+                - generic [ref=e1259]: medium
+              - cell "Cynthia Mwangi c-103" [ref=e1260]:
+                - generic [ref=e1261]:
+                  - paragraph [ref=e1263]: Cynthia Mwangi
+                  - paragraph [ref=e1264]: c-103
+              - cell "Cheque return 2× in 30d r-14" [ref=e1265]:
+                - generic [ref=e1266]:
+                  - paragraph [ref=e1267]: Cheque return 2× in 30d
+                  - paragraph [ref=e1268]: r-14
+              - cell "IND_TXN_11" [ref=e1269]:
+                - generic [ref=e1271]: IND_TXN_11
+              - cell "48d" [ref=e1272]
+              - cell "Breached 999% of 24h" [ref=e1273]:
+                - generic [ref=e1274]:
+                  - generic [ref=e1275]: Breached
+                  - generic [ref=e1276]: 999% of 24h
+              - cell "unassigned" [ref=e1277]
+            - row "Select alert a-1013 1.34 conf 55% low Mary Wambui c-113 Card spend anomaly z-score > 2.5 r-34 IND_TXN_03 48d Breached 999% of 72h unassigned" [ref=e1278] [cursor=pointer]:
+              - cell "Select alert a-1013" [ref=e1279]:
+                - checkbox "Select alert a-1013" [ref=e1280]
+              - cell "1.34 conf 55%" [ref=e1281]:
+                - generic [ref=e1282]:
+                  - generic [ref=e1283]: "1.34"
+                  - generic [ref=e1284]: conf 55%
+              - cell "low" [ref=e1285]:
+                - generic [ref=e1286]: low
+              - cell "Mary Wambui c-113" [ref=e1287]:
+                - generic [ref=e1288]:
+                  - paragraph [ref=e1290]: Mary Wambui
+                  - paragraph [ref=e1291]: c-113
+              - cell "Card spend anomaly z-score > 2.5 r-34" [ref=e1292]:
+                - generic [ref=e1293]:
+                  - paragraph [ref=e1294]: Card spend anomaly z-score > 2.5
+                  - paragraph [ref=e1295]: r-34
+              - cell "IND_TXN_03" [ref=e1296]:
+                - generic [ref=e1298]: IND_TXN_03
+              - cell "48d" [ref=e1299]
+              - cell "Breached 999% of 72h" [ref=e1300]:
+                - generic [ref=e1301]:
+                  - generic [ref=e1302]: Breached
+                  - generic [ref=e1303]: 999% of 72h
+              - cell "unassigned" [ref=e1304]
+            - row "Select alert a-1004 0.97 conf 55% low Daniel Wanjiku c-104 r-03 r-03 IND_CRD_05 48d Breached 999% of 72h unassigned" [ref=e1305] [cursor=pointer]:
+              - cell "Select alert a-1004" [ref=e1306]:
+                - checkbox "Select alert a-1004" [ref=e1307]
+              - cell "0.97 conf 55%" [ref=e1308]:
+                - generic [ref=e1309]:
+                  - generic [ref=e1310]: "0.97"
+                  - generic [ref=e1311]: conf 55%
+              - cell "low" [ref=e1312]:
+                - generic [ref=e1313]: low
+              - cell "Daniel Wanjiku c-104" [ref=e1314]:
+                - generic [ref=e1315]:
+                  - paragraph [ref=e1317]: Daniel Wanjiku
+                  - paragraph [ref=e1318]: c-104
+              - cell "r-03 r-03" [ref=e1319]:
+                - generic [ref=e1320]:
+                  - paragraph [ref=e1321]: r-03
+                  - paragraph [ref=e1322]: r-03
+              - cell "IND_CRD_05" [ref=e1323]:
+                - generic [ref=e1325]: IND_CRD_05
+              - cell "48d" [ref=e1326]
+              - cell "Breached 999% of 72h" [ref=e1327]:
+                - generic [ref=e1328]:
+                  - generic [ref=e1329]: Breached
+                  - generic [ref=e1330]: 999% of 72h
+              - cell "unassigned" [ref=e1331]
+        - paragraph [ref=e1332]: "Live stream: disconnected"
+  - button "Open ZorEWS Copilot" [ref=e1333] [cursor=pointer]:
+    - img [ref=e1334]
+  - dialog:
+    - banner:
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - paragraph: ZorEWS Copilot
+          - paragraph: Enterprise Risk Intelligence Assistant
+      - generic:
+        - generic: 16 Centers
+        - button:
+          - img
+    - generic:
+      - generic: All systems operational
+      - generic: ·
+      - generic: "Context: alerts"
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+            - generic: ZorEWS Copilot
+          - paragraph: Welcome back, Alice Mwangi 👋
+          - paragraph: Enterprise Risk Intelligence · Live
+        - generic:
+          - generic:
+            - paragraph: Today's Risk Snapshot
+          - generic:
+            - link:
+              - /url: /alerts
+              - paragraph: "5"
+              - paragraph: Critical Alerts
+            - link:
+              - /url: /customers?level=High
+              - paragraph: "22"
+              - paragraph: High Risk Accounts
+            - link:
+              - /url: /investigation-center
+              - paragraph: "41"
+              - paragraph: Active Investigations
+            - link:
+              - /url: /regulatory-compliance-center
+              - paragraph: "3"
+              - paragraph: Compliance Gaps
+            - link:
+              - /url: /admin/security
+              - paragraph: "5"
+              - paragraph: Security Events
+            - link:
+              - /url: /recovery-center
+              - paragraph: "4"
+              - paragraph: Recovery Events
+        - generic:
+          - generic:
+            - paragraph: Top Priorities
+          - generic:
+            - generic:
+              - generic: "1"
+              - paragraph: Review critical fraud cluster in MSME segment
+            - generic:
+              - generic: "2"
+              - paragraph: Approve 2 escalated investigation cases
+            - generic:
+              - generic: "3"
+              - paragraph: RBI monthly AML filing — 8 days remaining
+            - generic:
+              - generic: "4"
+              - paragraph: "NPA early warning: 8 borrowers above threshold"
+            - generic:
+              - generic: "5"
+              - paragraph: "Security anomaly: after-hours admin access detected"
+        - generic:
+          - paragraph: Quick Access
+          - generic:
+            - button:
+              - img
+              - generic: Executive Summary
+              - img
+            - button:
+              - img
+              - generic: Investigation Queue
+              - img
+            - button:
+              - img
+              - generic: Compliance Overview
+              - img
+            - button:
+              - img
+              - generic: Predictive Forecast
+              - img
+            - button:
+              - img
+              - generic: Security Overview
+              - img
+        - paragraph: Ask anything about risk, compliance, or any enterprise center ↓
+    - generic:
+      - paragraph: Suggested Prompts
+      - generic:
+        - button: Summarise all critical alerts
+        - button: Why is alert ALT-001 flagged?
+        - button: Show SLA breach alerts
+        - button: Open investigation from top alert
+    - generic:
+      - generic:
+        - img
+        - textbox:
+          - /placeholder: Ask anything… search IDs, query risk, get briefings
+      - button [disabled]:
+        - img
+    - generic:
+      - paragraph: ZorEWS Copilot · Enterprise Risk Intelligence
+      - generic:
+        - link:
+          - /url: /ai/workbench
+          - text: AI Workbench
+          - img

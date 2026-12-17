@@ -1,0 +1,906 @@
+- generic [ref=e3]:
+  - link "Skip to main content" [ref=e4] [cursor=pointer]:
+    - /url: "#main-content"
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e11]:
+        - paragraph [ref=e12]: ZorEWS
+        - paragraph [ref=e13]: Early Warning System
+    - navigation "Primary" [ref=e14]:
+      - list [ref=e15]:
+        - listitem [ref=e16]:
+          - link "Dashboard" [ref=e17] [cursor=pointer]:
+            - /url: /
+            - img [ref=e18]
+            - generic [ref=e23]: Dashboard
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - button "Data Cleaning" [expanded] [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]:
+              - img [ref=e28]
+              - generic [ref=e32]: Data Cleaning
+            - img [ref=e33]
+          - list [ref=e35]:
+            - listitem [ref=e36]:
+              - link "Data ingestion" [ref=e37] [cursor=pointer]:
+                - /url: /admin/ingestion
+                - img [ref=e38]
+                - generic [ref=e42]: Data ingestion
+            - listitem [ref=e43]:
+              - link "Data profiling (AI)" [ref=e44] [cursor=pointer]:
+                - /url: /admin/data-profiling
+                - img [ref=e45]
+                - generic [ref=e57]: Data profiling (AI)
+            - listitem [ref=e58]:
+              - link "Anomaly detection (AI)" [ref=e59] [cursor=pointer]:
+                - /url: /admin/anomalies
+                - img [ref=e60]
+                - generic [ref=e62]: Anomaly detection (AI)
+            - listitem [ref=e63]:
+              - link "Reconciliation" [ref=e64] [cursor=pointer]:
+                - /url: /admin/reconciliation
+                - img [ref=e65]
+                - generic [ref=e69]: Reconciliation
+            - listitem [ref=e70]:
+              - link "DQ score" [ref=e71] [cursor=pointer]:
+                - /url: /admin/dq-score
+                - img [ref=e72]
+                - generic [ref=e75]: DQ score
+            - listitem [ref=e76]:
+              - link "Streaming Latency" [ref=e77] [cursor=pointer]:
+                - /url: /admin/streaming-latency
+                - img [ref=e78]
+                - generic [ref=e81]: Streaming Latency
+            - listitem [ref=e82]:
+              - link "Integration Readiness" [ref=e83] [cursor=pointer]:
+                - /url: /admin/integration-readiness
+                - img [ref=e84]
+                - generic [ref=e86]: Integration Readiness
+        - generic [ref=e87]:
+          - button "Bank — Early Warning" [expanded] [ref=e88] [cursor=pointer]:
+            - generic [ref=e89]:
+              - img [ref=e90]
+              - generic [ref=e93]: Bank — Early Warning
+            - img [ref=e94]
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Borrower watch" [ref=e98] [cursor=pointer]:
+                - /url: /borrower-watch
+                - img [ref=e99]
+                - generic [ref=e102]: Borrower watch
+            - listitem [ref=e103]:
+              - link "Account behaviour" [ref=e104] [cursor=pointer]:
+                - /url: /account-behaviour
+                - img [ref=e105]
+                - generic [ref=e107]: Account behaviour
+            - listitem [ref=e108]:
+              - link "Financial ratios" [ref=e109] [cursor=pointer]:
+                - /url: /financial-ratios
+                - img [ref=e110]
+                - generic [ref=e112]: Financial ratios
+            - listitem [ref=e113]:
+              - link "SMA Classification" [ref=e114] [cursor=pointer]:
+                - /url: /banking/sma
+                - img [ref=e115]
+                - generic [ref=e118]: SMA Classification
+            - listitem [ref=e119]:
+              - link "NPA Prediction" [ref=e120] [cursor=pointer]:
+                - /url: /banking/npa-prediction
+                - img [ref=e121]
+                - generic [ref=e133]: NPA Prediction
+            - listitem [ref=e134]:
+              - link "Fraud signals" [ref=e135] [cursor=pointer]:
+                - /url: /fraud-signals
+                - img [ref=e136]
+                - generic [ref=e138]: Fraud signals
+            - listitem [ref=e139]:
+              - link "Sector Watch" [ref=e140] [cursor=pointer]:
+                - /url: /banking/sectors
+                - img [ref=e141]
+                - generic [ref=e143]: Sector Watch
+            - listitem [ref=e144]:
+              - link "Collections Risk" [ref=e145] [cursor=pointer]:
+                - /url: /collections-risk
+                - img [ref=e146]
+                - generic [ref=e152]: Collections Risk
+            - listitem [ref=e153]:
+              - link "Borrower Timeline" [ref=e154] [cursor=pointer]:
+                - /url: /borrower-timeline
+                - img [ref=e155]
+                - generic [ref=e159]: Borrower Timeline
+            - listitem [ref=e160]:
+              - link "Branch & Geography Risk" [ref=e161] [cursor=pointer]:
+                - /url: /branch-heatmap
+                - img [ref=e162]
+                - generic [ref=e164]: Branch & Geography Risk
+            - listitem [ref=e165]:
+              - link "Customers" [ref=e166] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e167]
+                - generic [ref=e172]: Customers
+        - generic [ref=e173]:
+          - button "Insurance — Early Warning" [expanded] [ref=e174] [cursor=pointer]:
+            - generic [ref=e175]:
+              - img [ref=e176]
+              - generic [ref=e179]: Insurance — Early Warning
+            - img [ref=e180]
+          - list [ref=e182]:
+            - listitem [ref=e183]:
+              - link "Policy Lapse Risk" [ref=e184] [cursor=pointer]:
+                - /url: /insurance/policy-lapse
+                - img [ref=e185]
+                - generic [ref=e188]: Policy Lapse Risk
+            - listitem [ref=e189]:
+              - link "Claims Anomaly" [ref=e190] [cursor=pointer]:
+                - /url: /insurance/claims-anomaly
+                - img [ref=e191]
+                - generic [ref=e193]: Claims Anomaly
+            - listitem [ref=e194]:
+              - link "Fraud Detection" [ref=e195] [cursor=pointer]:
+                - /url: /insurance/fraud
+                - img [ref=e196]
+                - generic [ref=e200]: Fraud Detection
+            - listitem [ref=e201]:
+              - link "Solvency Watch" [ref=e202] [cursor=pointer]:
+                - /url: /insurance/solvency
+                - img [ref=e203]
+                - generic [ref=e206]: Solvency Watch
+            - listitem [ref=e207]:
+              - link "Persistency Watch" [ref=e208] [cursor=pointer]:
+                - /url: /insurance/persistency
+                - img [ref=e209]
+                - generic [ref=e211]: Persistency Watch
+            - listitem [ref=e212]:
+              - link "Underwriting Deviation" [ref=e213] [cursor=pointer]:
+                - /url: /insurance/underwriting
+                - img [ref=e214]
+                - generic [ref=e215]: Underwriting Deviation
+            - listitem [ref=e216]:
+              - link "Channel Risk" [ref=e217] [cursor=pointer]:
+                - /url: /insurance/channel-risk
+                - img [ref=e218]
+                - generic [ref=e223]: Channel Risk
+            - listitem [ref=e224]:
+              - link "Claim Investigation" [ref=e225] [cursor=pointer]:
+                - /url: /insurance/claim-investigation
+                - img [ref=e226]
+                - generic [ref=e231]: Claim Investigation
+            - listitem [ref=e232]:
+              - link "Policy Timeline" [ref=e233] [cursor=pointer]:
+                - /url: /insurance/policy-timeline
+                - img [ref=e234]
+                - generic [ref=e238]: Policy Timeline
+            - listitem [ref=e239]:
+              - link "Insurance Heatmaps" [ref=e240] [cursor=pointer]:
+                - /url: /insurance/heatmaps
+                - img [ref=e241]
+                - generic [ref=e243]: Insurance Heatmaps
+        - generic [ref=e244]:
+          - button "Action Center" [expanded] [ref=e245] [cursor=pointer]:
+            - generic [ref=e246]:
+              - img [ref=e247]
+              - generic [ref=e250]: Action Center
+            - img [ref=e251]
+          - list [ref=e253]:
+            - listitem [ref=e254]:
+              - link "Role Dashboard" [ref=e255] [cursor=pointer]:
+                - /url: /dashboards/role-based
+                - img [ref=e256]
+                - generic [ref=e261]: Role Dashboard
+            - listitem [ref=e262]:
+              - link "Dashboard Builder" [ref=e263] [cursor=pointer]:
+                - /url: /dashboards/builder
+                - img [ref=e264]
+                - generic [ref=e269]: Dashboard Builder
+            - listitem [ref=e270]:
+              - link "Executive Cockpit" [ref=e271] [cursor=pointer]:
+                - /url: /executive-cockpit
+                - img [ref=e272]
+                - generic [ref=e274]: Executive Cockpit
+            - listitem [ref=e275]:
+              - link "Predictive Risk Center" [ref=e276] [cursor=pointer]:
+                - /url: /predictive-risk-center
+                - img [ref=e277]
+                - generic [ref=e284]: Predictive Risk Center
+            - listitem [ref=e285]:
+              - link "Investigation Center" [ref=e286] [cursor=pointer]:
+                - /url: /investigation-center
+                - img [ref=e287]
+                - generic [ref=e290]: Investigation Center
+            - listitem [ref=e291]:
+              - link "Regulatory Compliance Center" [ref=e292] [cursor=pointer]:
+                - /url: /regulatory-compliance-center
+                - img [ref=e293]
+                - generic [ref=e299]: Regulatory Compliance Center
+            - listitem [ref=e300]:
+              - link "Data Fabric Center" [ref=e301] [cursor=pointer]:
+                - /url: /data-fabric-center
+                - img [ref=e302]
+                - generic [ref=e308]: Data Fabric Center
+            - listitem [ref=e309]:
+              - link "Enterprise Demo Foundation" [ref=e310] [cursor=pointer]:
+                - /url: /enterprise-demo-center
+                - img [ref=e311]
+                - generic [ref=e313]: Enterprise Demo Foundation
+            - listitem [ref=e314]:
+              - link "Demo Readiness & UAT" [ref=e315] [cursor=pointer]:
+                - /url: /demo-readiness-center
+                - img [ref=e316]
+                - generic [ref=e320]: Demo Readiness & UAT
+            - listitem [ref=e321]:
+              - link "Digital Twin Simulation" [ref=e322] [cursor=pointer]:
+                - /url: /digital-twin-center
+                - img [ref=e323]
+                - generic [ref=e326]: Digital Twin Simulation
+            - listitem [ref=e327]:
+              - link "Autonomous Risk Center" [ref=e328] [cursor=pointer]:
+                - /url: /autonomous-risk-center
+                - img [ref=e329]
+                - generic [ref=e332]: Autonomous Risk Center
+            - listitem [ref=e333]:
+              - link "AI Decisioning Center" [ref=e334] [cursor=pointer]:
+                - /url: /ai-decisioning-center
+                - img [ref=e335]
+                - generic [ref=e347]: AI Decisioning Center
+            - listitem [ref=e348]:
+              - link "Integration Marketplace" [ref=e349] [cursor=pointer]:
+                - /url: /integration-marketplace
+                - img [ref=e350]
+                - generic [ref=e352]: Integration Marketplace
+            - listitem [ref=e353]:
+              - link "Board Reporting Center" [ref=e354] [cursor=pointer]:
+                - /url: /board-reporting-center
+                - img [ref=e355]
+                - generic [ref=e358]: Board Reporting Center
+            - listitem [ref=e359]:
+              - link "Event Streaming Center" [ref=e360] [cursor=pointer]:
+                - /url: /event-streaming-center
+                - img [ref=e361]
+                - generic [ref=e363]: Event Streaming Center
+            - listitem [ref=e364]:
+              - link "Operations Center" [ref=e365] [cursor=pointer]:
+                - /url: /operations-center
+                - img [ref=e366]
+                - generic [ref=e377]: Operations Center
+            - listitem [ref=e378]:
+              - link "Risk Intelligence Hub" [ref=e379] [cursor=pointer]:
+                - /url: /risk-intelligence
+                - img [ref=e380]
+                - generic [ref=e390]: Risk Intelligence Hub
+            - listitem [ref=e391]:
+              - link "Alerts" [ref=e392] [cursor=pointer]:
+                - /url: /alerts
+                - img [ref=e393]
+                - generic [ref=e396]: Alerts
+            - listitem [ref=e397]:
+              - link "Case Management" [ref=e398] [cursor=pointer]:
+                - /url: /cms/cases
+                - img [ref=e399]
+                - generic [ref=e402]: Case Management
+            - listitem [ref=e403]:
+              - link "Case Workflow" [ref=e404] [cursor=pointer]:
+                - /url: /cms/workflow
+                - img [ref=e405]
+                - generic [ref=e409]: Case Workflow
+            - listitem [ref=e410]:
+              - link "Reports" [ref=e411] [cursor=pointer]:
+                - /url: /reports
+                - img [ref=e412]
+                - generic [ref=e415]: Reports
+            - listitem [ref=e416]:
+              - link "Report Builder" [ref=e417] [cursor=pointer]:
+                - /url: /reports/builder
+                - img [ref=e418]
+                - generic [ref=e421]: Report Builder
+            - listitem [ref=e422]:
+              - link "Export History" [ref=e423] [cursor=pointer]:
+                - /url: /admin/exports
+                - img [ref=e424]
+                - generic [ref=e428]: Export History
+            - listitem [ref=e429]:
+              - link "Analytics" [ref=e430] [cursor=pointer]:
+                - /url: /analytics
+                - img [ref=e431]
+                - generic [ref=e434]: Analytics
+            - listitem [ref=e435]:
+              - link "Scenario" [ref=e436] [cursor=pointer]:
+                - /url: /scenario
+                - img [ref=e437]
+                - generic [ref=e439]: Scenario
+            - listitem [ref=e440]:
+              - link "Case scenarios" [ref=e441] [cursor=pointer]:
+                - /url: /admin/case-scenarios
+                - img [ref=e442]
+                - generic [ref=e444]: Case scenarios
+            - listitem [ref=e445]:
+              - link "Notification dispatches" [ref=e446] [cursor=pointer]:
+                - /url: /admin/notification-dispatches
+                - img [ref=e447]
+                - generic [ref=e450]: Notification dispatches
+        - generic [ref=e451]:
+          - button "AI Workbench" [expanded] [ref=e452] [cursor=pointer]:
+            - generic [ref=e453]:
+              - img [ref=e454]
+              - generic [ref=e457]: AI Workbench
+            - img [ref=e458]
+          - list [ref=e460]:
+            - listitem [ref=e461]:
+              - link "AI Workbench" [ref=e462] [cursor=pointer]:
+                - /url: /ai/workbench
+                - img [ref=e463]
+                - generic [ref=e466]: AI Workbench
+            - listitem [ref=e467]:
+              - link "Explainability" [ref=e468] [cursor=pointer]:
+                - /url: /ai/workbench/explainability
+                - img [ref=e469]
+                - generic [ref=e473]: Explainability
+            - listitem [ref=e474]:
+              - link "Model Registry" [ref=e475] [cursor=pointer]:
+                - /url: /ai/registry
+                - img [ref=e476]
+                - generic [ref=e486]: Model Registry
+            - listitem [ref=e487]:
+              - link "Experiment Tracking" [ref=e488] [cursor=pointer]:
+                - /url: /ai/experiments
+                - img [ref=e489]
+                - generic [ref=e491]: Experiment Tracking
+            - listitem [ref=e492]:
+              - link "Drift Detection" [ref=e493] [cursor=pointer]:
+                - /url: /ai/drift
+                - img [ref=e494]
+                - generic [ref=e496]: Drift Detection
+            - listitem [ref=e497]:
+              - link "AI Insights" [ref=e498] [cursor=pointer]:
+                - /url: /ai/insights
+                - img [ref=e499]
+                - generic [ref=e511]: AI Insights
+            - listitem [ref=e512]:
+              - link "Feature Store" [ref=e513] [cursor=pointer]:
+                - /url: /admin/feature-store
+                - img [ref=e514]
+                - generic [ref=e518]: Feature Store
+            - listitem [ref=e519]:
+              - link "AI Governance Center" [ref=e520] [cursor=pointer]:
+                - /url: /ai/governance
+                - img [ref=e521]
+                - generic [ref=e524]: AI Governance Center
+        - generic [ref=e525]:
+          - button "Configuration" [expanded] [ref=e526] [cursor=pointer]:
+            - generic [ref=e527]:
+              - img [ref=e528]
+              - generic [ref=e539]: Configuration
+            - img [ref=e540]
+          - list [ref=e542]:
+            - listitem [ref=e543]:
+              - link "Master Setup" [ref=e544] [cursor=pointer]:
+                - /url: /admin/master-setup
+                - img [ref=e545]
+                - generic [ref=e547]: Master Setup
+            - listitem [ref=e548]:
+              - link "Governance Center" [ref=e549] [cursor=pointer]:
+                - /url: /admin/governance
+                - img [ref=e550]
+                - generic [ref=e553]: Governance Center
+            - listitem [ref=e554]:
+              - link "Risk Score Config" [ref=e555] [cursor=pointer]:
+                - /url: /admin/risk-score-config
+                - img [ref=e556]
+                - generic [ref=e560]: Risk Score Config
+            - listitem [ref=e561]:
+              - link "Alert Classification" [ref=e562] [cursor=pointer]:
+                - /url: /admin/alert-classification
+                - img [ref=e563]
+                - generic [ref=e565]: Alert Classification
+            - listitem [ref=e566]:
+              - link "Case Management Setup" [ref=e567] [cursor=pointer]:
+                - /url: /admin/case-types
+                - img [ref=e568]
+                - generic [ref=e571]: Case Management Setup
+            - listitem [ref=e572]:
+              - link "Job & Scheduler" [ref=e573] [cursor=pointer]:
+                - /url: /admin/job-scheduler
+                - img [ref=e574]
+                - generic [ref=e577]: Job & Scheduler
+            - listitem [ref=e578]:
+              - link "Access Control" [ref=e579] [cursor=pointer]:
+                - /url: /admin/access-control
+                - img [ref=e580]
+                - generic [ref=e584]: Access Control
+            - listitem [ref=e585]:
+              - link "Rule Center" [ref=e586] [cursor=pointer]:
+                - /url: /rule-center
+                - img [ref=e587]
+                - generic [ref=e598]: Rule Center
+            - listitem [ref=e599]:
+              - link "Thresholds & Limits" [ref=e600] [cursor=pointer]:
+                - /url: /admin/thresholds-limits
+                - img [ref=e601]
+                - generic [ref=e604]: Thresholds & Limits
+            - listitem [ref=e605]:
+              - link "Workflows" [ref=e606] [cursor=pointer]:
+                - /url: /admin/workflows
+                - img [ref=e607]
+                - generic [ref=e611]: Workflows
+            - listitem [ref=e612]:
+              - link "Integrations" [ref=e613] [cursor=pointer]:
+                - /url: /admin/integrations
+                - img [ref=e614]
+                - generic [ref=e616]: Integrations
+            - listitem [ref=e617]:
+              - link "Webhooks" [ref=e618] [cursor=pointer]:
+                - /url: /admin/webhooks
+                - img [ref=e619]
+                - generic [ref=e623]: Webhooks
+        - generic [ref=e624]:
+          - button "Admin" [expanded] [ref=e625] [cursor=pointer]:
+            - generic [ref=e626]:
+              - img [ref=e627]
+              - generic [ref=e630]: Admin
+            - img [ref=e631]
+          - list [ref=e633]:
+            - listitem [ref=e634]:
+              - link "Users" [ref=e635] [cursor=pointer]:
+                - /url: /admin/users
+                - img [ref=e636]
+                - generic [ref=e640]: Users
+            - listitem [ref=e641]:
+              - link "Security Activity Center" [ref=e642] [cursor=pointer]:
+                - /url: /admin/security
+                - img [ref=e643]
+                - generic [ref=e646]: Security Activity Center
+            - listitem [ref=e647]:
+              - link "IAM Center" [ref=e648] [cursor=pointer]:
+                - /url: /admin/iam
+                - img [ref=e649]
+                - generic [ref=e661]: IAM Center
+            - listitem [ref=e662]:
+              - link "Audit Center" [ref=e663] [cursor=pointer]:
+                - /url: /audit-center
+                - img [ref=e664]
+                - generic [ref=e666]: Audit Center
+            - listitem [ref=e667]:
+              - link "Testing Hub" [ref=e668] [cursor=pointer]:
+                - /url: /admin/testing-hub
+                - img [ref=e669]
+                - generic [ref=e671]: Testing Hub
+            - listitem [ref=e672]:
+              - link "Glossary" [ref=e673] [cursor=pointer]:
+                - /url: /glossary
+                - img [ref=e674]
+                - generic [ref=e676]: Glossary
+            - listitem [ref=e677]:
+              - link "Tenants" [ref=e678] [cursor=pointer]:
+                - /url: /admin/tenants
+                - img [ref=e679]
+                - generic [ref=e683]: Tenants
+            - listitem [ref=e684]:
+              - link "Service clients" [ref=e685] [cursor=pointer]:
+                - /url: /admin/service-clients
+                - img [ref=e686]
+                - generic [ref=e690]: Service clients
+            - listitem [ref=e691]:
+              - link "User access override" [ref=e692] [cursor=pointer]:
+                - /url: /admin/user-access-override
+                - img [ref=e693]
+                - generic [ref=e696]: User access override
+            - listitem [ref=e697]:
+              - link "Escalation worker" [ref=e698] [cursor=pointer]:
+                - /url: /admin/escalation-worker
+                - img [ref=e699]
+                - generic [ref=e702]: Escalation worker
+            - listitem [ref=e703]:
+              - link "Recovery Center" [ref=e704] [cursor=pointer]:
+                - /url: /recovery-center
+                - img [ref=e705]
+                - generic [ref=e708]: Recovery Center
+  - generic [ref=e709]:
+    - banner [ref=e710]:
+      - button "Open command palette" [ref=e712] [cursor=pointer]:
+        - img [ref=e713]
+        - generic [ref=e716]: Search…
+        - generic [ref=e717]: ⌘K
+      - generic [ref=e718]:
+        - generic [ref=e719]:
+          - radiogroup "Vertical mode" [ref=e720]:
+            - radio "BANK" [checked] [ref=e721] [cursor=pointer]:
+              - img [ref=e722]
+              - text: BANK
+            - radio "INSURANCE" [ref=e725] [cursor=pointer]:
+              - img [ref=e726]
+              - text: INSURANCE
+          - generic [ref=e729]:
+            - img [ref=e730]
+            - generic [ref=e733]: Language
+            - combobox "Language" [ref=e734]:
+              - option "English" [selected]
+              - option "हिन्दी"
+              - option "རྫོང་ཁ"
+              - option "नेपाली"
+        - button "Notifications (0 unread, 0 active scenarios)" [ref=e736] [cursor=pointer]:
+          - img [ref=e737]
+        - button "AA Alice Mwangi admin" [ref=e743] [cursor=pointer]:
+          - generic [ref=e744]: AA
+          - generic [ref=e745]:
+            - paragraph [ref=e746]: Alice Mwangi
+            - paragraph [ref=e747]: admin
+          - img [ref=e748]
+    - main [ref=e750]:
+      - generic [ref=e751]:
+        - generic [ref=e752]:
+          - generic [ref=e755]:
+            - heading "Data Ingestion" [level=1] [ref=e756]
+            - paragraph [ref=e757]: Source Feeds management — connectors, schema drift, failure log.
+          - button "Add source" [ref=e759] [cursor=pointer]:
+            - img [ref=e760]
+            - text: Add source
+        - generic [ref=e761]:
+          - generic [ref=e762]:
+            - paragraph [ref=e763]: Total connectors
+            - paragraph [ref=e764]: "10"
+            - generic [ref=e765]: Across all source types
+          - generic [ref=e766]:
+            - paragraph [ref=e767]: Healthy
+            - paragraph [ref=e768]: "9"
+            - generic [ref=e769]: Sources up + within SLA
+          - generic [ref=e770]:
+            - paragraph [ref=e771]: Attention required
+            - paragraph [ref=e772]: "1"
+            - generic [ref=e773]: Degraded / failing / paused
+          - generic [ref=e774]:
+            - paragraph [ref=e775]: Schema drift
+            - paragraph [ref=e776]: "0"
+            - generic [ref=e777]: 10 clean of 10
+        - generic [ref=e778]:
+          - generic [ref=e779]:
+            - heading "Source Feeds" [level=2] [ref=e780]:
+              - generic [ref=e781]:
+                - img [ref=e782]
+                - text: Source Feeds
+            - button "Refresh" [ref=e784] [cursor=pointer]:
+              - img [ref=e785]
+              - text: Refresh
+          - table [ref=e791]:
+            - rowgroup [ref=e792]:
+              - row "Source name Type Schedule Last sync Status Rows last 24h Owner Actions" [ref=e793]:
+                - columnheader "Source name" [ref=e794]
+                - columnheader "Type" [ref=e795]
+                - columnheader "Schedule" [ref=e796]
+                - columnheader "Last sync" [ref=e797]
+                - columnheader "Status" [ref=e798]
+                - columnheader "Rows last 24h" [ref=e799]
+                - columnheader "Owner" [ref=e800]
+                - columnheader "Actions" [ref=e801]
+            - rowgroup [ref=e802]:
+              - row "Core Banking Loan Book CBS · cbs_loan_book Kafka stream continuous — healthy 47,323 — Runs" [ref=e803]:
+                - cell "Core Banking Loan Book CBS · cbs_loan_book" [ref=e804]:
+                  - generic [ref=e805]: Core Banking Loan Book
+                  - generic [ref=e806]: CBS · cbs_loan_book
+                - cell "Kafka stream" [ref=e807]
+                - cell "continuous" [ref=e808]
+                - cell "—" [ref=e809]
+                - cell "healthy" [ref=e810]:
+                  - generic [ref=e811]: healthy
+                - cell "47,323" [ref=e812]
+                - cell "—" [ref=e813]
+                - cell "Runs" [ref=e814]:
+                  - generic [ref=e815]:
+                    - button "Sync now" [ref=e816] [cursor=pointer]:
+                      - img [ref=e817]
+                    - button "Runs" [ref=e822] [cursor=pointer]
+                    - button "Pause" [ref=e823] [cursor=pointer]:
+                      - img [ref=e824]
+                    - button "Edit" [ref=e827] [cursor=pointer]:
+                      - img [ref=e828]
+              - row "Core Insurance — Policies CORE_INSURANCE · core_insurance_policies SFTP drop daily 02:00 — healthy 18,345 — Runs" [ref=e831]:
+                - cell "Core Insurance — Policies CORE_INSURANCE · core_insurance_policies" [ref=e832]:
+                  - generic [ref=e833]: Core Insurance — Policies
+                  - generic [ref=e834]: CORE_INSURANCE · core_insurance_policies
+                - cell "SFTP drop" [ref=e835]
+                - cell "daily 02:00" [ref=e836]
+                - cell "—" [ref=e837]
+                - cell "healthy" [ref=e838]:
+                  - generic [ref=e839]: healthy
+                - cell "18,345" [ref=e840]
+                - cell "—" [ref=e841]
+                - cell "Runs" [ref=e842]:
+                  - generic [ref=e843]:
+                    - button "Sync now" [ref=e844] [cursor=pointer]:
+                      - img [ref=e845]
+                    - button "Runs" [ref=e850] [cursor=pointer]
+                    - button "Pause" [ref=e851] [cursor=pointer]:
+                      - img [ref=e852]
+                    - button "Edit" [ref=e855] [cursor=pointer]:
+                      - img [ref=e856]
+              - row "Policy Master — Increments POLICY_MASTER · policy_master_increment Kafka stream every 5 min — healthy 44,243 — Runs" [ref=e859]:
+                - cell "Policy Master — Increments POLICY_MASTER · policy_master_increment" [ref=e860]:
+                  - generic [ref=e861]: Policy Master — Increments
+                  - generic [ref=e862]: POLICY_MASTER · policy_master_increment
+                - cell "Kafka stream" [ref=e863]
+                - cell "every 5 min" [ref=e864]
+                - cell "—" [ref=e865]
+                - cell "healthy" [ref=e866]:
+                  - generic [ref=e867]: healthy
+                - cell "44,243" [ref=e868]
+                - cell "—" [ref=e869]
+                - cell "Runs" [ref=e870]:
+                  - generic [ref=e871]:
+                    - button "Sync now" [ref=e872] [cursor=pointer]:
+                      - img [ref=e873]
+                    - button "Runs" [ref=e878] [cursor=pointer]
+                    - button "Pause" [ref=e879] [cursor=pointer]:
+                      - img [ref=e880]
+                    - button "Edit" [ref=e883] [cursor=pointer]:
+                      - img [ref=e884]
+              - row "Claims Feed CLAIMS · claims_feed Kafka stream every 1 min — healthy 46,698 — Runs" [ref=e887]:
+                - cell "Claims Feed CLAIMS · claims_feed" [ref=e888]:
+                  - generic [ref=e889]: Claims Feed
+                  - generic [ref=e890]: CLAIMS · claims_feed
+                - cell "Kafka stream" [ref=e891]
+                - cell "every 1 min" [ref=e892]
+                - cell "—" [ref=e893]
+                - cell "healthy" [ref=e894]:
+                  - generic [ref=e895]: healthy
+                - cell "46,698" [ref=e896]
+                - cell "—" [ref=e897]
+                - cell "Runs" [ref=e898]:
+                  - generic [ref=e899]:
+                    - button "Sync now" [ref=e900] [cursor=pointer]:
+                      - img [ref=e901]
+                    - button "Runs" [ref=e906] [cursor=pointer]
+                    - button "Pause" [ref=e907] [cursor=pointer]:
+                      - img [ref=e908]
+                    - button "Edit" [ref=e911] [cursor=pointer]:
+                      - img [ref=e912]
+              - row "Agent Productivity AGENT · agent_productivity Batch CSV daily 03:00 — degraded 5,712 — Runs" [ref=e915]:
+                - cell "Agent Productivity AGENT · agent_productivity" [ref=e916]:
+                  - generic [ref=e917]: Agent Productivity
+                  - generic [ref=e918]: AGENT · agent_productivity
+                - cell "Batch CSV" [ref=e919]
+                - cell "daily 03:00" [ref=e920]
+                - cell "—" [ref=e921]
+                - cell "degraded" [ref=e922]:
+                  - generic [ref=e923]: degraded
+                - cell "5,712" [ref=e924]
+                - cell "—" [ref=e925]
+                - cell "Runs" [ref=e926]:
+                  - generic [ref=e927]:
+                    - button "Sync now" [ref=e928] [cursor=pointer]:
+                      - img [ref=e929]
+                    - button "Runs" [ref=e934] [cursor=pointer]
+                    - button "Pause" [ref=e935] [cursor=pointer]:
+                      - img [ref=e936]
+                    - button "Edit" [ref=e939] [cursor=pointer]:
+                      - img [ref=e940]
+              - row "AML Watchlist Sync AML · aml_watchlist REST API hourly — healthy 371 — Runs" [ref=e943]:
+                - cell "AML Watchlist Sync AML · aml_watchlist" [ref=e944]:
+                  - generic [ref=e945]: AML Watchlist Sync
+                  - generic [ref=e946]: AML · aml_watchlist
+                - cell "REST API" [ref=e947]
+                - cell "hourly" [ref=e948]
+                - cell "—" [ref=e949]
+                - cell "healthy" [ref=e950]:
+                  - generic [ref=e951]: healthy
+                - cell "371" [ref=e952]
+                - cell "—" [ref=e953]
+                - cell "Runs" [ref=e954]:
+                  - generic [ref=e955]:
+                    - button "Sync now" [ref=e956] [cursor=pointer]:
+                      - img [ref=e957]
+                    - button "Runs" [ref=e962] [cursor=pointer]
+                    - button "Pause" [ref=e963] [cursor=pointer]:
+                      - img [ref=e964]
+                    - button "Edit" [ref=e967] [cursor=pointer]:
+                      - img [ref=e968]
+              - row "Credit Bureau Pull BUREAU · bureau_pull REST API weekly — healthy 80,230 — Runs" [ref=e971]:
+                - cell "Credit Bureau Pull BUREAU · bureau_pull" [ref=e972]:
+                  - generic [ref=e973]: Credit Bureau Pull
+                  - generic [ref=e974]: BUREAU · bureau_pull
+                - cell "REST API" [ref=e975]
+                - cell "weekly" [ref=e976]
+                - cell "—" [ref=e977]
+                - cell "healthy" [ref=e978]:
+                  - generic [ref=e979]: healthy
+                - cell "80,230" [ref=e980]
+                - cell "—" [ref=e981]
+                - cell "Runs" [ref=e982]:
+                  - generic [ref=e983]:
+                    - button "Sync now" [ref=e984] [cursor=pointer]:
+                      - img [ref=e985]
+                    - button "Runs" [ref=e990] [cursor=pointer]
+                    - button "Pause" [ref=e991] [cursor=pointer]:
+                      - img [ref=e992]
+                    - button "Edit" [ref=e995] [cursor=pointer]:
+                      - img [ref=e996]
+              - row "IFRS9 Stage Feed IFRS9 · ifrs9_stage_feed REST API daily 04:00 — healthy 377 — Runs" [ref=e999]:
+                - cell "IFRS9 Stage Feed IFRS9 · ifrs9_stage_feed" [ref=e1000]:
+                  - generic [ref=e1001]: IFRS9 Stage Feed
+                  - generic [ref=e1002]: IFRS9 · ifrs9_stage_feed
+                - cell "REST API" [ref=e1003]
+                - cell "daily 04:00" [ref=e1004]
+                - cell "—" [ref=e1005]
+                - cell "healthy" [ref=e1006]:
+                  - generic [ref=e1007]: healthy
+                - cell "377" [ref=e1008]
+                - cell "—" [ref=e1009]
+                - cell "Runs" [ref=e1010]:
+                  - generic [ref=e1011]:
+                    - button "Sync now" [ref=e1012] [cursor=pointer]:
+                      - img [ref=e1013]
+                    - button "Runs" [ref=e1018] [cursor=pointer]
+                    - button "Pause" [ref=e1019] [cursor=pointer]:
+                      - img [ref=e1020]
+                    - button "Edit" [ref=e1023] [cursor=pointer]:
+                      - img [ref=e1024]
+              - row "Branch Transactions Stream BRANCH · branch_transactions Kafka stream continuous — healthy 62,906 — Runs" [ref=e1027]:
+                - cell "Branch Transactions Stream BRANCH · branch_transactions" [ref=e1028]:
+                  - generic [ref=e1029]: Branch Transactions Stream
+                  - generic [ref=e1030]: BRANCH · branch_transactions
+                - cell "Kafka stream" [ref=e1031]
+                - cell "continuous" [ref=e1032]
+                - cell "—" [ref=e1033]
+                - cell "healthy" [ref=e1034]:
+                  - generic [ref=e1035]: healthy
+                - cell "62,906" [ref=e1036]
+                - cell "—" [ref=e1037]
+                - cell "Runs" [ref=e1038]:
+                  - generic [ref=e1039]:
+                    - button "Sync now" [ref=e1040] [cursor=pointer]:
+                      - img [ref=e1041]
+                    - button "Runs" [ref=e1046] [cursor=pointer]
+                    - button "Pause" [ref=e1047] [cursor=pointer]:
+                      - img [ref=e1048]
+                    - button "Edit" [ref=e1051] [cursor=pointer]:
+                      - img [ref=e1052]
+              - row "Collections Outbox COLLECTION · collections_outbox REST API every 15 min — healthy 619 — Runs" [ref=e1055]:
+                - cell "Collections Outbox COLLECTION · collections_outbox" [ref=e1056]:
+                  - generic [ref=e1057]: Collections Outbox
+                  - generic [ref=e1058]: COLLECTION · collections_outbox
+                - cell "REST API" [ref=e1059]
+                - cell "every 15 min" [ref=e1060]
+                - cell "—" [ref=e1061]
+                - cell "healthy" [ref=e1062]:
+                  - generic [ref=e1063]: healthy
+                - cell "619" [ref=e1064]
+                - cell "—" [ref=e1065]
+                - cell "Runs" [ref=e1066]:
+                  - generic [ref=e1067]:
+                    - button "Sync now" [ref=e1068] [cursor=pointer]:
+                      - img [ref=e1069]
+                    - button "Runs" [ref=e1074] [cursor=pointer]
+                    - button "Pause" [ref=e1075] [cursor=pointer]:
+                      - img [ref=e1076]
+                    - button "Edit" [ref=e1079] [cursor=pointer]:
+                      - img [ref=e1080]
+        - generic [ref=e1083]:
+          - heading "Schema Drift Detection" [level=2] [ref=e1085]:
+            - generic [ref=e1086]:
+              - img [ref=e1087]
+              - text: Schema Drift Detection
+          - generic [ref=e1091]:
+            - paragraph [ref=e1092]: No schema drift detected.
+            - paragraph [ref=e1093]: All 10 connectors match the platform schema baseline.
+        - generic [ref=e1094]:
+          - heading "Failure Log" [level=2] [ref=e1096]:
+            - generic [ref=e1097]:
+              - img [ref=e1098]
+              - text: Failure Log
+          - paragraph [ref=e1100]: Loading…
+  - button "Open ZorEWS Copilot" [ref=e1101] [cursor=pointer]:
+    - img [ref=e1102]
+  - dialog:
+    - banner:
+      - generic:
+        - generic:
+          - img
+        - generic:
+          - paragraph: ZorEWS Copilot
+          - paragraph: Enterprise Risk Intelligence Assistant
+      - generic:
+        - generic: 16 Centers
+        - button:
+          - img
+    - generic:
+      - generic: All systems operational
+      - generic: ·
+      - generic: "Context: unknown"
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - img
+            - generic: ZorEWS Copilot
+          - paragraph: Welcome back, Alice Mwangi 👋
+          - paragraph: Enterprise Risk Intelligence · Live
+        - generic:
+          - generic:
+            - paragraph: Today's Risk Snapshot
+          - generic:
+            - link:
+              - /url: /alerts
+              - paragraph: "6"
+              - paragraph: Critical Alerts
+            - link:
+              - /url: /customers?level=High
+              - paragraph: "85"
+              - paragraph: High Risk Accounts
+            - link:
+              - /url: /investigation-center
+              - paragraph: "30"
+              - paragraph: Active Investigations
+            - link:
+              - /url: /regulatory-compliance-center
+              - paragraph: "8"
+              - paragraph: Compliance Gaps
+            - link:
+              - /url: /admin/security
+              - paragraph: "3"
+              - paragraph: Security Events
+            - link:
+              - /url: /recovery-center
+              - paragraph: "7"
+              - paragraph: Recovery Events
+        - generic:
+          - generic:
+            - paragraph: Top Priorities
+          - generic:
+            - generic:
+              - generic: "1"
+              - paragraph: Review critical fraud cluster in MSME segment
+            - generic:
+              - generic: "2"
+              - paragraph: Approve 2 escalated investigation cases
+            - generic:
+              - generic: "3"
+              - paragraph: RBI monthly AML filing — 8 days remaining
+            - generic:
+              - generic: "4"
+              - paragraph: "NPA early warning: 8 borrowers above threshold"
+            - generic:
+              - generic: "5"
+              - paragraph: "Security anomaly: after-hours admin access detected"
+        - generic:
+          - paragraph: Quick Access
+          - generic:
+            - button:
+              - img
+              - generic: Executive Summary
+              - img
+            - button:
+              - img
+              - generic: Investigation Queue
+              - img
+            - button:
+              - img
+              - generic: Compliance Overview
+              - img
+            - button:
+              - img
+              - generic: Predictive Forecast
+              - img
+            - button:
+              - img
+              - generic: Security Overview
+              - img
+        - paragraph: Ask anything about risk, compliance, or any enterprise center ↓
+    - generic:
+      - paragraph: Suggested Prompts
+      - generic:
+        - button: Executive summary
+        - button: Show pending investigations
+        - button: Compliance gaps today
+        - button: Predictive forecast 90d
+    - generic:
+      - generic:
+        - img
+        - textbox:
+          - /placeholder: Ask anything… search IDs, query risk, get briefings
+      - button [disabled]:
+        - img
+    - generic:
+      - paragraph: ZorEWS Copilot · Enterprise Risk Intelligence
+      - generic:
+        - link:
+          - /url: /ai/workbench
+          - text: AI Workbench
+          - img

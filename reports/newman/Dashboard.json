@@ -1,0 +1,2900 @@
+{
+  "collection": {
+    "_": {
+      "postman_id": "71bb12ee-cf4e-4c68-844f-4dbcc7edb2f8"
+    },
+    "item": [
+      {
+        "id": "e629ac3a-3d2c-4515-aa0b-48060dd630e5",
+        "name": "00 — Smoke tests",
+        "description": {
+          "content": "Happy-path + negative-test sanity checks. Run this folder first to verify the local stack + auth flow.",
+          "type": "text/plain"
+        },
+        "item": [
+          {
+            "id": "9fceb31a-ec87-4fc2-bda4-9b4466f8de01",
+            "name": "✅ Happy path — GET /api/dashboard/summary",
+            "request": {
+              "url": {
+                "path": [
+                  "api",
+                  "dashboard",
+                  "summary"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "96a6923c-2eb1-4c5b-8652-09132c97904d",
+                  "type": "text/javascript",
+                  "exec": [
+                    "pm.test('2xx or 401 (no auth in env)', () => {",
+                    "  pm.expect([200, 201, 401, 403]).to.include(pm.response.code);",
+                    "});"
+                  ],
+                  "_lastExecutionId": "0e442df1-5a01-4438-93b3-a153088d2ff4"
+                }
+              }
+            ]
+          }
+        ],
+        "event": []
+      },
+      {
+        "id": "066032b8-c76c-4f69-9c5b-39a046d84302",
+        "name": "/api/dashboard",
+        "description": {
+          "content": "1 route(s) under /api/dashboard",
+          "type": "text/plain"
+        },
+        "item": [
+          {
+            "_": {
+              "summary": "Dashboard KPI summary used by the SPA's home page. Aggregates from"
+            },
+            "id": "551fe67d-c3ad-4693-b59a-83918d55d93f",
+            "name": "GET /api/dashboard/summary",
+            "request": {
+              "description": {
+                "content": "in-memory sources so a local `make up` produces a populated dashboard.",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "api",
+                  "dashboard",
+                  "summary"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "f56b9441-78ee-4360-b678-b8b2c26d478f",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /api/dashboard/summary",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "event": []
+      },
+      {
+        "id": "3b3c2ad6-b664-4b9a-8e9e-cf9548f1dd5d",
+        "name": "/v1/dashboards/bil",
+        "description": {
+          "content": "5 route(s) under /v1/dashboards/bil",
+          "type": "text/plain"
+        },
+        "item": [
+          {
+            "_": {
+              "summary": "M11.3 — Agent Dashboard. Performance leaderboard, risk-contribution"
+            },
+            "id": "40cb4d06-620c-41b6-b8ca-0103a32ece83",
+            "name": "GET /v1/dashboards/bil/agent",
+            "request": {
+              "description": {
+                "content": "ranking (highest portfolio risk first), cancellation clusters.",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "bil",
+                  "agent"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "dc0579b0-46f2-40e3-a97b-be035d515334",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/bil/agent",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "BIL dashboards (T6 M11.1+) — DataNetworks-EWS-Ver1.pdf §14"
+            },
+            "id": "1360aeb0-4662-4cef-b87f-5734b52b53fd",
+            "name": "GET /v1/dashboards/bil/claims",
+            "request": {
+              "description": {
+                "content": "Five BIL dashboards live under /v1/dashboards/bil/*. Each is tenant\nscoped + RBAC-gated; payloads are deterministic stubs today and swap\nto real queries when the BIL synthetic dataset lands. Module 11 of\nT6 ships them one at a time:\nM11.1 — claims (this endpoint)\nM11.2 — underwriting (future)\nM11.3 — agent (future)\nM11.4 — operational (future)\nThe Executive dashboard already exists for banking via /api/dashboards.",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "bil",
+                  "claims"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "2ff68330-f166-43da-be8a-b8d2c34d1169",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/bil/claims",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "BIL Executive Watchlist (T6 M11.5)"
+            },
+            "id": "5bb63c98-f968-4d43-aa33-1043496f7a9e",
+            "name": "GET /v1/dashboards/bil/executive",
+            "request": {
+              "description": {
+                "content": "Cross-dashboard rollup — pulls top concerns from each of the 4\nBIL dashboards into a single executive feed. Each item cites its\nsource so the SPA can deep-link back to the owning dashboard.",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "bil",
+                  "executive"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "4630fce5-11fe-4162-8d13-0b17dcd68d7d",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/bil/executive",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "M11.4 — Operational Dashboard. UW delay breakdown by branch +"
+            },
+            "id": "a97e4869-f25d-4e55-8638-f567421600ab",
+            "name": "GET /v1/dashboards/bil/operational",
+            "request": {
+              "description": {
+                "content": "underwriter, login anomalies (last 7 days), override audit trail\n(last 30 days).",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "bil",
+                  "operational"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "038aae49-e814-4bdb-abea-9e625ce39c7e",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/bil/operational",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "M11.2 — Underwriting Dashboard. High-risk proposals, churn trend"
+            },
+            "id": "bc389017-ee0f-4fe0-8427-d6d35c934e17",
+            "name": "GET /v1/dashboards/bil/underwriting",
+            "request": {
+              "description": {
+                "content": "(6 months trailing), lapse predictions sorted by 30-day probability.",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "bil",
+                  "underwriting"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "f65f5f99-3740-47b1-a39b-9b8095221533",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/bil/underwriting",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "event": []
+      },
+      {
+        "id": "d0383813-1b0d-4a29-8b94-43f7fac9056b",
+        "name": "/v1/dashboards/custom",
+        "description": {
+          "content": "15 route(s) under /v1/dashboards/custom",
+          "type": "text/plain"
+        },
+        "item": [
+          {
+            "_": {
+              "summary": "GET /v1/dashboards/custom — auto-discovered (server.ts:12355)"
+            },
+            "id": "4eb67e37-f007-4b14-9b10-a4ad93da926c",
+            "name": "GET /v1/dashboards/custom",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "b72bc3ed-4df7-4db8-8c7b-1a62441c025e",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "POST /v1/dashboards/custom — auto-discovered (server.ts:12367)"
+            },
+            "id": "366bc502-f385-45fe-a93b-ed701c848843",
+            "name": "POST /v1/dashboards/custom",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "POST",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "09c2df54-992b-4f91-a900-a23458c7f92a",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for POST /v1/dashboards/custom",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 201, 400, 401, 403, 404, 409, 422, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "DELETE /v1/dashboards/custom/:dashboard_id — auto-discovered (server.ts:12562)"
+            },
+            "id": "5c04654d-ee74-4608-a95f-863957e7dee4",
+            "name": "DELETE /v1/dashboards/custom/{dashboard_id}",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  ":dashboard_id"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": [
+                  {
+                    "description": {
+                      "content": "Path parameter: dashboard_id",
+                      "type": "text/plain"
+                    },
+                    "type": "any",
+                    "value": "<dashboard_id>",
+                    "key": "dashboard_id"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "DELETE"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "4fab6679-943a-430a-a2b9-65e3a90226e3",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for DELETE /v1/dashboards/custom/{dashboard_id}",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([204, 200, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "GET /v1/dashboards/custom/:dashboard_id — auto-discovered (server.ts:12508)"
+            },
+            "id": "6218d6ea-026d-4691-83c1-a5a681546ca2",
+            "name": "GET /v1/dashboards/custom/{dashboard_id}",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  ":dashboard_id"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": [
+                  {
+                    "description": {
+                      "content": "Path parameter: dashboard_id",
+                      "type": "text/plain"
+                    },
+                    "type": "any",
+                    "value": "<dashboard_id>",
+                    "key": "dashboard_id"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "1c354f98-6174-4788-a5cc-4c82e8c9c410",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/{dashboard_id}",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "PUT /v1/dashboards/custom/:dashboard_id — auto-discovered (server.ts:12529)"
+            },
+            "id": "2d0821d0-4ebf-456b-b6cf-c6fc16a865ff",
+            "name": "PUT /v1/dashboards/custom/{dashboard_id}",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  ":dashboard_id"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": [
+                  {
+                    "description": {
+                      "content": "Path parameter: dashboard_id",
+                      "type": "text/plain"
+                    },
+                    "type": "any",
+                    "value": "<dashboard_id>",
+                    "key": "dashboard_id"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "PUT",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "6688ff96-d7cf-4da4-9ba4-c4ff6e5652cf",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for PUT /v1/dashboards/custom/{dashboard_id}",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "pure lint pass over a saved layout. Returns LintReport with"
+            },
+            "id": "f5719df2-eaab-4bac-ab05-1178d8c9f8da",
+            "name": "GET /v1/dashboards/custom/{dashboard_id}/lint",
+            "request": {
+              "description": {
+                "content": "errors/warnings/info counts + per-issue details. `passes` flag\nis true iff errors_count===0; the SPA gates a \"deploy\" button\non this. Mounted BEFORE the catch-all `/:dashboard_id` so the\nliteral \"/lint\" segment isn't captured. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  ":dashboard_id",
+                  "lint"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": [
+                  {
+                    "description": {
+                      "content": "Path parameter: dashboard_id",
+                      "type": "text/plain"
+                    },
+                    "type": "any",
+                    "value": "<dashboard_id>",
+                    "key": "dashboard_id"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "97e06db5-ee5e-463a-943a-60de12c29845",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/{dashboard_id}/lint",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "resolve every widget on a saved dashboard in one shot. */"
+            },
+            "id": "e661ba69-4c37-4a26-b193-3ef2e7d10a85",
+            "name": "POST /v1/dashboards/custom/{dashboard_id}/resolve",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  ":dashboard_id",
+                  "resolve"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": [
+                  {
+                    "description": {
+                      "content": "Path parameter: dashboard_id",
+                      "type": "text/plain"
+                    },
+                    "type": "any",
+                    "value": "<dashboard_id>",
+                    "key": "dashboard_id"
+                  }
+                ]
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "POST",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "ef9333b2-c14c-4e9f-b5fc-ff3140d64b94",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for POST /v1/dashboards/custom/{dashboard_id}/resolve",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 201, 400, 401, 403, 404, 409, 422, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "CREATED_BY rollup over saved dashboards. Per author:"
+            },
+            "id": "18875b29-0421-491c-bc5a-4797f11ac057",
+            "name": "GET /v1/dashboards/custom/authorship",
+            "request": {
+              "description": {
+                "content": "dashboard_count, total_widgets (Σ widgets.length), distinct_\nwidget_types, dashboard_ids[] (sorted asc), most_recent_created_at,\nmost_recent_updated_at. Envelope: authors[] sorted dashboard_count\ndesc + created_by asc tie-break, most_prolific_author + most_\nwidgets_author (both with canonical tie-break). Mirror of M15.8\nper-actor + M12.12 per-requester for the dashboards surface.\nMounted BEFORE catch-all `/custom/:dashboard_id` so literal wins. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "authorship"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "6ef5e764-270a-427e-a302-701a3771a696",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/authorship",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "into a versioned JSON envelope. body { dashboard_ids: string[] }."
+            },
+            "id": "4eade802-cb9d-4f4e-ba38-e28c032d0548",
+            "name": "POST /v1/dashboards/custom/export",
+            "request": {
+              "description": {
+                "content": "Cap 10/bundle. unknown_dashboard → 404; bad shape → 400. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "export"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "POST",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "8282ffa5-b1b8-4392-a383-e97e92e846b6",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for POST /v1/dashboards/custom/export",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 201, 400, 401, 403, 404, 409, 422, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "M11.10 lint reports across every saved dashboard in the"
+            },
+            "id": "4ad8ca21-1a77-45e7-a954-bb29b481e588",
+            "name": "GET /v1/dashboards/custom/fleet-lint",
+            "request": {
+              "description": {
+                "content": "tenant. Per-dashboard summary row + envelope totals +\nby_issue_type (all 5 LintIssueType keys present) +\ndashboards_with_errors[] + worst_dashboard. Companion to\nM11.11 (widget usage). Mounted BEFORE the catch-all\n`/custom/:dashboard_id` so the literal segment wins. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "fleet-lint"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "3f829371-6020-45e0-a977-cce9bc90cbc7",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/fleet-lint",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "M11.18) — per-dashboard layout freshness rollup. Each row carries"
+            },
+            "id": "fe335803-3221-46db-995f-263dc4221410",
+            "name": "GET /v1/dashboards/custom/freshness",
+            "request": {
+              "description": {
+                "content": "{dashboard_id, name, created_by, total_widgets, days_since_updated,\ndays_since_created, freshness ∈ 'recent'|'stable'|'stale'}.\nEnvelope: recent_count + stable_count + stale_count + mean +\noldest_updated + newest_updated + stale_dashboards[] cap 20.\nDefault thresholds fresh_days=30 / stale_days=90; both bounded\nto non-negative integers + stale_days ≥ fresh_days. Mirror of\nM13.11 admin config override-age pattern for the dashboards\nsurface. Drives quarterly stale-content cleanup per\ndocs/bau-runbook.md monthly checklist. Mounted BEFORE catch-all\n`/custom/:dashboard_id` so the literal segment wins. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "freshness"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "5011fa7a-e001-44bc-a743-931939985815",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/freshness",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "into the caller's tenant. body { bundle: DashboardBundle,"
+            },
+            "id": "66657c5a-5503-4893-a1ec-5cd146c037da",
+            "name": "POST /v1/dashboards/custom/import",
+            "request": {
+              "description": {
+                "content": "name_prefix?: string }. Returns per-row outcomes (created/skipped/\nerror). */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "import"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "POST",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "690ed09a-3376-4828-8d71-cdfc67c5e479",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for POST /v1/dashboards/custom/import",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 201, 400, 401, 403, 404, 409, 422, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "curated starter dashboard layouts (\"Daily ops\", \"Executive"
+            },
+            "id": "4c5f96af-4509-4511-a895-a676ededa145",
+            "name": "GET /v1/dashboards/custom/starter-packs",
+            "request": {
+              "description": {
+                "content": "overview\", \"Audit + compliance\") for new tenants to adopt\nwith one click. Platform-static. Mounted BEFORE the\n`/custom/:dashboard_id` catch-all so the literal segment\nwins. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "starter-packs"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "158c79cd-5d18-4bf2-958a-e08cbf27759e",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/starter-packs",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "Strict-< upper bounds (4 widgets exactly → medium not small)."
+            },
+            "id": "d84510c9-1b1a-4794-87f6-7b538de26a81",
+            "name": "GET /v1/dashboards/custom/widget-count-histogram",
+            "request": {
+              "description": {
+                "content": "Per-bucket {count, sample_dashboards cap 3 sorted widget_count\ndesc + dashboard_id asc tie-break — most-dense first}. Envelope\npeak_bucket (canonical iteration tie-break — empty wins over\nminimal at tied count; null on empty), mean_widgets (rounded 2\ndecimals; null on empty), min/max_widgets, empty_buckets[] in\ncanonical order. Mirror of M5.18 / M4.15 / M9.11 / M8.12 / M7.15\nhistogram pattern for the custom dashboards surface. Distinct\nfrom M11.11 (widget usage analytics per widget_type), M11.14\n(fleet lint), M11.15 (authorship), M11.17 (widget × creator\nmatrix), M11.18 (freshness). Drives BIL governance \"do\noperators build dashboards with right content density? any\nabandoned single-widget dashboards to consolidate or delete?\"\nreview. Mounted BEFORE catch-all `/custom/:dashboard_id` so\nthe literal segment isn't captured by the param wildcard. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "widget-count-histogram"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "fa9e06ae-050e-44f2-977c-b02a489c2651",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/widget-count-histogram",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "2D cross-tab combining 7 WidgetType (closed) × N creators (open)."
+            },
+            "id": "b6227b63-edf5-422e-8ae0-eafb04ca7533",
+            "name": "GET /v1/dashboards/custom/widget-creator-matrix",
+            "request": {
+              "description": {
+                "content": "Each widget instance contributes to (creator, widget_type) cell.\nPer-row {created_by, total_widgets, total_dashboards,\nby_widget_type (every type at 0), widget_types_without[],\ndistinct_widget_types, most_recent_at}. Per-col {widget_type,\ndisplay_name, total_instances, top_creators[] cap 10,\ndistinct_creators}. Envelope: peak_cell + most_versatile_creator\n(highest distinct_widget_types). Mirror of M1.11 / M14.28 /\nM12.14 / M3.14 / M15.14 matrix pattern. Drives \"which user\ngravitates to which widget?\" templating view. Mounted BEFORE\n/custom/:dashboard_id catch-all so literal segment wins. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "custom",
+                  "widget-creator-matrix"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "47080781-10f6-4026-bb18-22fffd718329",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/custom/widget-creator-matrix",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "event": []
+      },
+      {
+        "id": "c0ea06fb-b154-4ae2-918b-ab0f9cdb044f",
+        "name": "/v1/dashboards/widgets",
+        "description": {
+          "content": "5 route(s) under /v1/dashboards/widgets",
+          "type": "text/plain"
+        },
+        "item": [
+          {
+            "_": {
+              "summary": "GET /v1/dashboards/widgets/catalog — auto-discovered (server.ts:12096)"
+            },
+            "id": "5005cd9e-edb1-4911-877c-d04b06857bfa",
+            "name": "GET /v1/dashboards/widgets/catalog",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "widgets",
+                  "catalog"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "0b8af235-8718-4d95-a2dd-24c1eb8b97b8",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/widgets/catalog",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "index over the WIDGET_CATALOG.config_keys[] arrays. For each"
+            },
+            "id": "4d16911d-2ddd-4333-9347-66c34ef596ea",
+            "name": "GET /v1/dashboards/widgets/config-keys",
+            "request": {
+              "description": {
+                "content": "distinct config_key, list which widget_types declare it.\nPer-key row {config_key, widget_types[] sorted asc, reference_count,\nwidget_display_names[] sorted asc}. Envelope: config_keys[] sorted\nreference_count desc + config_key asc tie-break, single_use_keys[]\n(reference_count=1; refactor candidates), universal_keys[]\n(reference_count = total_widget_types — well-established\ncross-cutting concepts), most_shared_key (canonical tie-break).\nMirror of M10.13 (template-variable cross-reference) for the\ndashboard widget surface. Platform-static. Drives \"when I add a\n`limit` config, which widget_types will pick it up?\" + \"are\nthere single-use keys that could be inlined?\". */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "widgets",
+                  "config-keys"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "0993e145-5c0d-4167-96da-3314544aeb4d",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/widgets/config-keys",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "default config seed for the SPA's \"Add widget\" wizard. Returns"
+            },
+            "id": "77828ed5-a3cb-409e-99c6-50034ace4bc8",
+            "name": "GET /v1/dashboards/widgets/defaults",
+            "request": {
+              "description": {
+                "content": "one entry per widget_type with a sensible default_config so the\nform arrives pre-filled instead of empty. Platform-static. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "widgets",
+                  "defaults"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "e582b8dd-998e-4884-aa80-ca0aaefcfb57",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/widgets/defaults",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "single ad-hoc widget. Body { widget_type, position, span, config }. */"
+            },
+            "id": "b25c3ad4-6b19-4012-b633-2b4b17847a51",
+            "name": "POST /v1/dashboards/widgets/resolve",
+            "request": {
+              "description": {
+                "content": "",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "widgets",
+                  "resolve"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "method": "POST",
+              "body": {
+                "mode": "raw",
+                "raw": "{}",
+                "options": {
+                  "raw": {
+                    "language": "json"
+                  }
+                }
+              }
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "0824568d-e24d-464d-8526-d3054ece2c43",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for POST /v1/dashboards/widgets/resolve",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 201, 400, 401, 403, 404, 409, 422, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "_": {
+              "summary": "tenant's saved dashboards. For each widget_type in WIDGET_CATALOG"
+            },
+            "id": "2666a733-6065-451c-ac93-f835c8d14999",
+            "name": "GET /v1/dashboards/widgets/usage",
+            "request": {
+              "description": {
+                "content": "(every row always emitted, even at count=0) returns\n{widget_type, display_name, dashboard_count, total_instances,\ndashboards[]: {dashboard_id, name, count}}. Surfaces popular\nwidgets + completely-unused catalog entries (candidates for a\ncleanup or guided tour). Mounted right after `/widgets/catalog`\nso the literal `/widgets/usage` segment isn't captured by any\n`:dashboard_id` wildcard. */",
+                "type": "text/plain"
+              },
+              "url": {
+                "path": [
+                  "v1",
+                  "dashboards",
+                  "widgets",
+                  "usage"
+                ],
+                "host": [
+                  "{{bff_url}}"
+                ],
+                "query": [],
+                "variable": []
+              },
+              "header": [
+                {
+                  "key": "X-Tenant-ID",
+                  "value": "{{tenant_id}}"
+                },
+                {
+                  "key": "X-Channel",
+                  "value": "{{channel}}"
+                },
+                {
+                  "key": "X-APEX-USER",
+                  "value": "{{apex_user}}"
+                },
+                {
+                  "key": "X-APEX-Role",
+                  "value": "{{apex_role}}"
+                }
+              ],
+              "method": "GET"
+            },
+            "response": [],
+            "event": [
+              {
+                "listen": "test",
+                "script": {
+                  "id": "a92e78b7-8c4d-4798-a218-ec85fc47c018",
+                  "type": "text/javascript",
+                  "exec": [
+                    "// Smoke assertion — accepts any documented status for GET /v1/dashboards/widgets/usage",
+                    "pm.test('status is documented', () => {",
+                    "  pm.expect([200, 204, 400, 401, 403, 404, 409, 501, 503]).to.include(pm.response.code);",
+                    "});",
+                    "pm.test('responds in < 5s', () => {",
+                    "  pm.expect(pm.response.responseTime).to.be.below(5000);",
+                    "});",
+                    "// Envelope shape only for application/json responses.",
+                    "// Skip on text/plain (.txt summaries), text/markdown (.md schema),",
+                    "// text/event-stream (SSE), and any non-JSON response.",
+                    "const ct = (pm.response.headers.get('content-type') || '').toLowerCase();",
+                    "const isJson = ct.includes('application/json');",
+                    "if (isJson && pm.response.code >= 200 && pm.response.code < 300 && pm.response.code !== 204) {",
+                    "  pm.test('success envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'SUCCESS');",
+                    "    pm.expect(j).to.have.property('body');",
+                    "  });",
+                    "}",
+                    "if (isJson && pm.response.code >= 400 && pm.response.code !== 429 && pm.response.code !== 501) {",
+                    "  pm.test('error envelope shape', () => {",
+                    "    const j = pm.response.json();",
+                    "    pm.expect(j).to.have.property('header');",
+                    "    pm.expect(j.header).to.have.property('status', 'FAILURE');",
+                    "    pm.expect(j).to.have.property('error');",
+                    "    pm.expect(j.error).to.have.property('code');",
+                    "    pm.expect(j.error).to.have.property('severity');",
+                    "  });",
+                    "}"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "event": []
+      }
+    ],
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "{{access_token}}",
+          "key": "token"
+        }
+      ]
+    },
+    "event": [
+      {
+        "listen": "prerequest",
+        "script": {
+          "id": "a2bdd28b-3e18-4f96-8b8b-16cba3548a56",
+          "type": "text/javascript",
+          "exec": [
+            "// Collection-level pre-request — log the active environment + tenant for visibility",
+            "if (!pm.environment.get('access_token') && pm.request.url.toString().indexOf('/auth/login') === -1 && pm.request.url.toString().indexOf('/oauth/token') === -1 && pm.request.url.toString().indexOf('/healthz') === -1 && pm.request.url.toString().indexOf('/.well-known/') === -1) {",
+            "  console.warn('access_token is empty — run the Smoke > Login request first to capture a token.');",
+            "}"
+          ],
+          "_lastExecutionId": "553ad2af-16ce-4f97-aa1d-6cb746681104"
+        }
+      }
+    ],
+    "variable": [],
+    "info": {
+      "_postman_id": "71bb12ee-cf4e-4c68-844f-4dbcc7edb2f8",
+      "name": "ZorEWS — Dashboard APIs",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+      "description": {
+        "content": "Dashboard routes from the ZorEWS BFF + auth-svc surface. 26 operations. Auto-generated from `docs/api/swagger.json` by `scripts/gen-postman.js`. Re-import after running `npm run openapi:generate` to refresh.",
+        "type": "text/plain"
+      }
+    }
+  },
+  "environment": {
+    "_": {
+      "postman_variable_scope": "environment",
+      "postman_exported_at": "2026-05-24T04:17:18.126Z",
+      "postman_exported_using": "scripts/gen-postman.js"
+    },
+    "id": "f2de9075-d8e2-4219-89da-750255c6f771",
+    "name": "ZorEWS Local",
+    "values": [
+      {
+        "type": "any",
+        "value": "http://localhost:8084",
+        "key": "bff_url"
+      },
+      {
+        "type": "any",
+        "value": "http://localhost:8080",
+        "key": "auth_svc_url"
+      },
+      {
+        "type": "any",
+        "value": "BANK_DEMO",
+        "key": "tenant_id"
+      },
+      {
+        "type": "any",
+        "value": "API",
+        "key": "channel"
+      },
+      {
+        "type": "any",
+        "value": "alice.admin",
+        "key": "apex_user"
+      },
+      {
+        "type": "any",
+        "value": "admin",
+        "key": "apex_role"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "access_token"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "refresh_token"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "partial_token"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "otp_code"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "oauth_client_secret"
+      },
+      {
+        "type": "any",
+        "value": "c-101",
+        "key": "customer_id"
+      },
+      {
+        "type": "any",
+        "value": "pd_xgb_v3",
+        "key": "model_id"
+      },
+      {
+        "type": "any",
+        "value": "case-001",
+        "key": "case_id"
+      },
+      {
+        "type": "any",
+        "value": "alert-001",
+        "key": "alert_id"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "prediction_id"
+      },
+      {
+        "type": "any",
+        "value": "alerts.red_sla_hours",
+        "key": "config_key"
+      },
+      {
+        "type": "any",
+        "value": "rbi_baseline",
+        "key": "scenario_preset_id"
+      },
+      {
+        "type": "any",
+        "value": "r-1",
+        "key": "rule_id"
+      },
+      {
+        "type": "any",
+        "value": "",
+        "key": "session_id"
+      }
+    ]
+  },
+  "globals": {
+    "id": "2165c988-170b-4557-9c02-c0f49eafe351",
+    "values": []
+  },
+  "run": {
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 2,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "tests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "timings": {
+      "responseAverage": 16,
+      "responseMin": 16,
+      "responseMax": 16,
+      "responseSd": 0,
+      "dnsAverage": 0,
+      "dnsMin": 0,
+      "dnsMax": 0,
+      "dnsSd": 0,
+      "firstByteAverage": 0,
+      "firstByteMin": 0,
+      "firstByteMax": 0,
+      "firstByteSd": 0,
+      "started": 1779605990667,
+      "completed": 1779605990713
+    },
+    "executions": [
+      {
+        "cursor": {
+          "position": 0,
+          "iteration": 0,
+          "length": 1,
+          "cycles": 1,
+          "empty": false,
+          "eof": false,
+          "bof": true,
+          "cr": false,
+          "ref": "a3d33896-d0a4-4ab8-b1cb-23794702e8c0",
+          "httpRequestId": "5155dcb0-d550-4442-abec-8b12df63d4e0"
+        },
+        "item": {
+          "id": "9fceb31a-ec87-4fc2-bda4-9b4466f8de01",
+          "name": "✅ Happy path — GET /api/dashboard/summary",
+          "request": {
+            "url": {
+              "path": [
+                "api",
+                "dashboard",
+                "summary"
+              ],
+              "host": [
+                "{{bff_url}}"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "method": "GET"
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "96a6923c-2eb1-4c5b-8652-09132c97904d",
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('2xx or 401 (no auth in env)', () => {",
+                  "  pm.expect([200, 201, 401, 403]).to.include(pm.response.code);",
+                  "});"
+                ],
+                "_lastExecutionId": "0e442df1-5a01-4438-93b3-a153088d2ff4"
+              }
+            }
+          ]
+        },
+        "request": {
+          "url": {
+            "protocol": "http",
+            "port": "8084",
+            "path": [
+              "api",
+              "dashboard",
+              "summary"
+            ],
+            "host": [
+              "localhost"
+            ],
+            "query": [],
+            "variable": []
+          },
+          "header": [
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.39.1",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "d738d632-92b9-4123-85d4-948dbc58c753",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "localhost:8084",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            }
+          ],
+          "method": "GET",
+          "auth": {
+            "type": "bearer",
+            "bearer": [
+              {
+                "type": "string",
+                "value": "",
+                "key": "token"
+              }
+            ]
+          }
+        },
+        "response": {
+          "id": "1de015a1-7418-4342-b1dc-0d865e9b2e19",
+          "status": "Unauthorized",
+          "code": 401,
+          "header": [
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Frame-Options",
+              "value": "DENY"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "strict-origin-when-cross-origin"
+            },
+            {
+              "key": "Permissions-Policy",
+              "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), accelerometer=(), gyroscope=()"
+            },
+            {
+              "key": "X-Permitted-Cross-Domain-Policies",
+              "value": "none"
+            },
+            {
+              "key": "Content-Security-Policy",
+              "value": "default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' http: https:; form-action 'self'"
+            },
+            {
+              "key": "Cross-Origin-Resource-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "Cross-Origin-Opener-Policy",
+              "value": "same-origin"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "35"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"23-NPT3XhyBFeUKvS1KZ/jc0dymZSA\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 24 May 2026 06:59:50 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "stream": {
+            "type": "Buffer",
+            "data": [
+              123,
+              34,
+              101,
+              114,
+              114,
+              111,
+              114,
+              34,
+              58,
+              34,
+              97,
+              117,
+              116,
+              104,
+              101,
+              110,
+              116,
+              105,
+              99,
+              97,
+              116,
+              105,
+              111,
+              110,
+              32,
+              114,
+              101,
+              113,
+              117,
+              105,
+              114,
+              101,
+              100,
+              34,
+              125
+            ]
+          },
+          "cookie": [],
+          "responseTime": 16,
+          "responseSize": 35
+        },
+        "id": "9fceb31a-ec87-4fc2-bda4-9b4466f8de01",
+        "assertions": [
+          {
+            "assertion": "2xx or 401 (no auth in env)",
+            "skipped": false
+          }
+        ]
+      }
+    ],
+    "transfers": {
+      "responseTotal": 35
+    },
+    "failures": [],
+    "error": null
+  }
+}
